@@ -1,0 +1,469 @@
+{
+  "types": {
+    "PlayerSettings": 1,
+    "InputManager": 1,
+    "TagManager": 1,
+    "AudioManager": 1,
+    "ScriptMapper": 1,
+    "MonoManager": 1,
+    "GraphicsSettings": 1,
+    "TimeManager": 1,
+    "DelayedCallManager": 1,
+    "PhysicsManager": 1,
+    "BuildSettings": 1,
+    "QualitySettings": 1,
+    "ResourceManager": 1,
+    "NavMeshProjectSettings": 1,
+    "Physics2DSettings": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "UnityConnectSettings": 1,
+    "StreamingManager": 1,
+    "VFXManager": 1,
+    "Shader": 109,
+    "PreloadData": 9,
+    "Material": 314,
+    "Texture2D": 489,
+    "MonoScript": 1680,
+    "Sprite": 636,
+    "MonoBehaviour": 12153,
+    "AudioClip": 209,
+    "Font": 8,
+    "AudioMixerController": 3,
+    "AudioMixerGroupController": 15,
+    "AudioMixerSnapshotController": 11,
+    "SpriteAtlas": 25,
+    "Cubemap": 13,
+    "GameObject": 16944,
+    "Transform": 6973,
+    "Camera": 15,
+    "AudioListener": 8,
+    "AudioSource": 163,
+    "RenderSettings": 8,
+    "LightmapSettings": 8,
+    "NavMeshSettings": 8,
+    "CanvasRenderer": 8452,
+    "Canvas": 103,
+    "RectTransform": 9971,
+    "Mesh": 351,
+    "LightProbes": 6,
+    "OcclusionCullingData": 2,
+    "MeshRenderer": 3979,
+    "MeshFilter": 3895,
+    "OcclusionCullingSettings": 2,
+    "Light": 62,
+    "OcclusionArea": 2,
+    "ParticleSystem": 256,
+    "ParticleSystemRenderer": 256,
+    "LightingSettings": 7,
+    "FlareLayer": 6,
+    "Rigidbody": 34,
+    "BoxCollider": 40,
+    "AnimationClip": 1,
+    "AnimatorController": 1,
+    "Animator": 2,
+    "TextAsset": 3,
+    "TrailRenderer": 1
+  },
+  "sample": [
+    {
+      "type": "PlayerSettings",
+      "name": "",
+      "path_id": 1
+    },
+    {
+      "type": "InputManager",
+      "name": "",
+      "path_id": 2
+    },
+    {
+      "type": "TagManager",
+      "name": "",
+      "path_id": 3
+    },
+    {
+      "type": "AudioManager",
+      "name": "",
+      "path_id": 4
+    },
+    {
+      "type": "ScriptMapper",
+      "name": "",
+      "path_id": 5
+    },
+    {
+      "type": "MonoManager",
+      "name": "",
+      "path_id": 6
+    },
+    {
+      "type": "GraphicsSettings",
+      "name": "",
+      "path_id": 7
+    },
+    {
+      "type": "TimeManager",
+      "name": "",
+      "path_id": 8
+    },
+    {
+      "type": "DelayedCallManager",
+      "name": "",
+      "path_id": 9
+    },
+    {
+      "type": "PhysicsManager",
+      "name": "",
+      "path_id": 10
+    },
+    {
+      "type": "BuildSettings",
+      "name": "",
+      "path_id": 11
+    },
+    {
+      "type": "QualitySettings",
+      "name": "",
+      "path_id": 12
+    },
+    {
+      "type": "ResourceManager",
+      "name": "",
+      "path_id": 13
+    },
+    {
+      "type": "NavMeshProjectSettings",
+      "name": "",
+      "path_id": 14
+    },
+    {
+      "type": "Physics2DSettings",
+      "name": "",
+      "path_id": 15
+    },
+    {
+      "type": "RuntimeInitializeOnLoadManager",
+      "name": "",
+      "path_id": 17
+    },
+    {
+      "type": "UnityConnectSettings",
+      "name": "",
+      "path_id": 18
+    },
+    {
+      "type": "StreamingManager",
+      "name": "",
+      "path_id": 19
+    },
+    {
+      "type": "VFXManager",
+      "name": "",
+      "path_id": 20
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 6
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 7
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 19
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 62
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 64
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 65
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 66
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 67
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 68
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 69
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 74
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 75
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 102
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 105
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 107
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 109
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 110
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 111
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 113
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9000
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9001
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9002
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9003
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9004
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9007
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9100
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9101
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 9102
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 10753
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 10757
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 10770
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 10783
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15104
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15105
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15106
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15304
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15308
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15309
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 15312
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 16000
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 16001
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 16003
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 17000
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 19011
+    },
+    {
+      "type": "Shader",
+      "name": "",
+      "path_id": 4800000
+    },
+    {
+      "type": "PreloadData",
+      "name": "",
+      "path_id": 1
+    },
+    {
+      "type": "Material",
+      "name": "Sprites-Default",
+      "path_id": 2
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_9",
+      "path_id": 3
+    },
+    {
+      "type": "Texture2D",
+      "name": "ChennaiGames-logo-PNG",
+      "path_id": 4
+    },
+    {
+      "type": "Texture2D",
+      "name": "Medium01",
+      "path_id": 5
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_23",
+      "path_id": 6
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_2",
+      "path_id": 7
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_17",
+      "path_id": 8
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_31",
+      "path_id": 9
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_25",
+      "path_id": 10
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_4",
+      "path_id": 11
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_6",
+      "path_id": 12
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_14",
+      "path_id": 13
+    },
+    {
+      "type": "Texture2D",
+      "name": "LDR_LLL1_15",
+      "path_id": 14
+    },
+    {
+      "type": "Texture2D",
+      "name": "Medium05",
+      "path_id": 15
+    },
+    {
+      "type": "Texture2D",
+      "name": "SearchTex",
+      "path_id": 16
+    }
+  ]
+}

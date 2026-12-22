@@ -1,0 +1,6513 @@
+{
+  "meshes": [
+    {
+      "name": "Cube.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.001_66.obj",
+      "bytes": 5257
+    },
+    {
+      "name": "PickUp_3A",
+      "path": "mr-racer/extracted\\exported\\meshes\\PickUp_3A_67.obj",
+      "bytes": 127293
+    },
+    {
+      "name": "Mesh_Cash_01",
+      "path": "mr-racer/extracted\\exported\\meshes\\Mesh_Cash_01_68.obj",
+      "bytes": 5223
+    },
+    {
+      "name": "Mesh_Cash_02",
+      "path": "mr-racer/extracted\\exported\\meshes\\Mesh_Cash_02_69.obj",
+      "bytes": 5267
+    },
+    {
+      "name": "Cylinder",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder_70.obj",
+      "bytes": 24414
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_71.obj",
+      "bytes": 997
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_72.obj",
+      "bytes": 10954
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_73.obj",
+      "bytes": 19836
+    },
+    {
+      "name": "Cylinder.000",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder.000_74.obj",
+      "bytes": 10471
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_75.obj",
+      "bytes": 12227
+    },
+    {
+      "name": "Cylinder.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder.001_76.obj",
+      "bytes": 10471
+    },
+    {
+      "name": "Cube.000",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.000_77.obj",
+      "bytes": 5257
+    },
+    {
+      "name": "TailGate",
+      "path": "mr-racer/extracted\\exported\\meshes\\TailGate_78.obj",
+      "bytes": 7554
+    },
+    {
+      "name": "TailGate_Addon",
+      "path": "mr-racer/extracted\\exported\\meshes\\TailGate_Addon_79.obj",
+      "bytes": 3555
+    },
+    {
+      "name": "Cover",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cover_80.obj",
+      "bytes": 40118
+    },
+    {
+      "name": "Lights",
+      "path": "mr-racer/extracted\\exported\\meshes\\Lights_81.obj",
+      "bytes": 45860
+    },
+    {
+      "name": "CG Logo",
+      "path": "mr-racer/extracted\\exported\\meshes\\CG Logo_115.obj",
+      "bytes": 148440
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_116.obj",
+      "bytes": 54409
+    },
+    {
+      "name": "MR Logo",
+      "path": "mr-racer/extracted\\exported\\meshes\\MR Logo_117.obj",
+      "bytes": 107616
+    },
+    {
+      "name": "Celing",
+      "path": "mr-racer/extracted\\exported\\meshes\\Celing_118.obj",
+      "bytes": 3454
+    },
+    {
+      "name": "Glass Door1",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass Door1_119.obj",
+      "bytes": 2408
+    },
+    {
+      "name": "Piller",
+      "path": "mr-racer/extracted\\exported\\meshes\\Piller_120.obj",
+      "bytes": 15902
+    },
+    {
+      "name": "Poster",
+      "path": "mr-racer/extracted\\exported\\meshes\\Poster_121.obj",
+      "bytes": 2394
+    },
+    {
+      "name": "wall",
+      "path": "mr-racer/extracted\\exported\\meshes\\wall_122.obj",
+      "bytes": 4835
+    },
+    {
+      "name": "Glass Door2",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass Door2_123.obj",
+      "bytes": 2398
+    },
+    {
+      "name": "Reception table",
+      "path": "mr-racer/extracted\\exported\\meshes\\Reception table_124.obj",
+      "bytes": 5874
+    },
+    {
+      "name": "Sedan_5A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Sedan_5A_89.obj",
+      "bytes": 118359
+    },
+    {
+      "name": "Truck_1B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Truck_1B_90.obj",
+      "bytes": 174036
+    },
+    {
+      "name": "Truck_1A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Truck_1A_91.obj",
+      "bytes": 277228
+    },
+    {
+      "name": "Cistern",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cistern_92.obj",
+      "bytes": 168181
+    },
+    {
+      "name": "Body_52",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_52_93.obj",
+      "bytes": 252051
+    },
+    {
+      "name": "Plane.005",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.005_94.obj",
+      "bytes": 522
+    },
+    {
+      "name": "Plane.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.002_95.obj",
+      "bytes": 520
+    },
+    {
+      "name": "Hybrid_1B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Hybrid_1B_96.obj",
+      "bytes": 133620
+    },
+    {
+      "name": "Compact_3C",
+      "path": "mr-racer/extracted\\exported\\meshes\\Compact_3C_97.obj",
+      "bytes": 111603
+    },
+    {
+      "name": "Bus_2A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Bus_2A_98.obj",
+      "bytes": 130821
+    },
+    {
+      "name": "Taxi_2A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taxi_2A_99.obj",
+      "bytes": 102521
+    },
+    {
+      "name": "Airplane_Nieuport_10_Body_UV01",
+      "path": "mr-racer/extracted\\exported\\meshes\\Airplane_Nieuport_10_Body_UV01_100.obj",
+      "bytes": 73248
+    },
+    {
+      "name": "Plane.003",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.003_101.obj",
+      "bytes": 516
+    },
+    {
+      "name": "Sedan_6A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Sedan_6A_102.obj",
+      "bytes": 118378
+    },
+    {
+      "name": "Van_2A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Van_2A_103.obj",
+      "bytes": 94765
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_104.obj",
+      "bytes": 520
+    },
+    {
+      "name": "Cargo_Box",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cargo_Box_105.obj",
+      "bytes": 68842
+    },
+    {
+      "name": "Plane.004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.004_106.obj",
+      "bytes": 522
+    },
+    {
+      "name": "Plane.004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.004_107.obj",
+      "bytes": 390
+    },
+    {
+      "name": "Interceptor",
+      "path": "mr-racer/extracted\\exported\\meshes\\Interceptor_108.obj",
+      "bytes": 115036
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_109.obj",
+      "bytes": 514
+    },
+    {
+      "name": "Wheel_2B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_2B_110.obj",
+      "bytes": 21415
+    },
+    {
+      "name": "Glass_52",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass_52_111.obj",
+      "bytes": 11709
+    },
+    {
+      "name": "Plane.003",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.003_112.obj",
+      "bytes": 388
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_113.obj",
+      "bytes": 12024
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_114.obj",
+      "bytes": 15818
+    },
+    {
+      "name": "Body_Kit_1B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_Kit_1B_115.obj",
+      "bytes": 33709
+    },
+    {
+      "name": "Wheel_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Rear_L_116.obj",
+      "bytes": 38970
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_117.obj",
+      "bytes": 15338
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_118.obj",
+      "bytes": 17684
+    },
+    {
+      "name": "Plane.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.002_119.obj",
+      "bytes": 388
+    },
+    {
+      "name": "Taillights_52",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taillights_52_120.obj",
+      "bytes": 4930
+    },
+    {
+      "name": "Cube.003",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.003_121.obj",
+      "bytes": 60784
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_122.obj",
+      "bytes": 13508
+    },
+    {
+      "name": "Spoiler_1B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Spoiler_1B_123.obj",
+      "bytes": 24084
+    },
+    {
+      "name": "Wheel_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Rear_L_124.obj",
+      "bytes": 35853
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_125.obj",
+      "bytes": 18929
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_126.obj",
+      "bytes": 12024
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_127.obj",
+      "bytes": 25836
+    },
+    {
+      "name": "Wheel_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Rear_L_128.obj",
+      "bytes": 33219
+    },
+    {
+      "name": "Matte_52",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_52_129.obj",
+      "bytes": 143728
+    },
+    {
+      "name": "Wheel_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_L_130.obj",
+      "bytes": 37864
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_131.obj",
+      "bytes": 380
+    },
+    {
+      "name": "Wheel_Front.L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front.L_132.obj",
+      "bytes": 16301
+    },
+    {
+      "name": "Wheel_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_L_133.obj",
+      "bytes": 13542
+    },
+    {
+      "name": "Body_22",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_22_134.obj",
+      "bytes": 201701
+    },
+    {
+      "name": "Matte_17",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_17_135.obj",
+      "bytes": 225641
+    },
+    {
+      "name": "Glass_12",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass_12_136.obj",
+      "bytes": 17717
+    },
+    {
+      "name": "Matte_22",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_22_137.obj",
+      "bytes": 209884
+    },
+    {
+      "name": "Taillight_17",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taillight_17_138.obj",
+      "bytes": 1497
+    },
+    {
+      "name": "Taillights_12",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taillights_12_139.obj",
+      "bytes": 4899
+    },
+    {
+      "name": "Glass_22",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass_22_140.obj",
+      "bytes": 8589
+    },
+    {
+      "name": "Glass_17",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass_17_141.obj",
+      "bytes": 6775
+    },
+    {
+      "name": "Body_12",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_12_142.obj",
+      "bytes": 185297
+    },
+    {
+      "name": "Matte_12",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_12_143.obj",
+      "bytes": 239747
+    },
+    {
+      "name": "Taillights_22",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taillights_22_144.obj",
+      "bytes": 2518
+    },
+    {
+      "name": "Body_17",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_17_145.obj",
+      "bytes": 213230
+    },
+    {
+      "name": "Wheel_Back_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Back_L_146.obj",
+      "bytes": 41454
+    },
+    {
+      "name": "Helicopter_1A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Helicopter_1A_10.obj",
+      "bytes": 122626
+    },
+    {
+      "name": "Landing_Gear_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Landing_Gear_Rear_L_11.obj",
+      "bytes": 9063
+    },
+    {
+      "name": "Wheel_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Rear_L_12.obj",
+      "bytes": 11476
+    },
+    {
+      "name": "Landing_Gear_Rear_R",
+      "path": "mr-racer/extracted\\exported\\meshes\\Landing_Gear_Rear_R_13.obj",
+      "bytes": 9078
+    },
+    {
+      "name": "Wheel_Rear_R",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Rear_R_14.obj",
+      "bytes": 11476
+    },
+    {
+      "name": "Landing_Gear_Front",
+      "path": "mr-racer/extracted\\exported\\meshes\\Landing_Gear_Front_15.obj",
+      "bytes": 7354
+    },
+    {
+      "name": "Wheel_Front",
+      "path": "mr-racer/extracted\\exported\\meshes\\Wheel_Front_16.obj",
+      "bytes": 11474
+    },
+    {
+      "name": "Flap_Front_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Flap_Front_L_17.obj",
+      "bytes": 4282
+    },
+    {
+      "name": "Flap_Front_R",
+      "path": "mr-racer/extracted\\exported\\meshes\\Flap_Front_R_18.obj",
+      "bytes": 4223
+    },
+    {
+      "name": "Flap_Rear_R",
+      "path": "mr-racer/extracted\\exported\\meshes\\Flap_Rear_R_19.obj",
+      "bytes": 3439
+    },
+    {
+      "name": "Flap_Rear_L",
+      "path": "mr-racer/extracted\\exported\\meshes\\Flap_Rear_L_20.obj",
+      "bytes": 3343
+    },
+    {
+      "name": "Tail_Rotor",
+      "path": "mr-racer/extracted\\exported\\meshes\\Tail_Rotor_21.obj",
+      "bytes": 18687
+    },
+    {
+      "name": "Main_Rotor",
+      "path": "mr-racer/extracted\\exported\\meshes\\Main_Rotor_22.obj",
+      "bytes": 51255
+    },
+    {
+      "name": "Cube.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.002_452.obj",
+      "bytes": 157560
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_453.obj",
+      "bytes": 2448
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_454.obj",
+      "bytes": 2406
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_455.obj",
+      "bytes": 7013
+    },
+    {
+      "name": "Cube_006",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_006_456.obj",
+      "bytes": 44169
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_457.obj",
+      "bytes": 66963
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_458.obj",
+      "bytes": 21191
+    },
+    {
+      "name": "Plane.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.002_459.obj",
+      "bytes": 354
+    },
+    {
+      "name": "Plane.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.002_460.obj",
+      "bytes": 50474
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_461.obj",
+      "bytes": 10910
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_462.obj",
+      "bytes": 298
+    },
+    {
+      "name": "Body_49",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_49_463.obj",
+      "bytes": 236521
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_464.obj",
+      "bytes": 7196
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_465.obj",
+      "bytes": 993
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_466.obj",
+      "bytes": 66195
+    },
+    {
+      "name": "wheel_spare",
+      "path": "mr-racer/extracted\\exported\\meshes\\wheel_spare_467.obj",
+      "bytes": 63451
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_468.obj",
+      "bytes": 76661
+    },
+    {
+      "name": "Cube_004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_004_469.obj",
+      "bytes": 41974
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_470.obj",
+      "bytes": 18799
+    },
+    {
+      "name": "Boulders_low5:Group2",
+      "path": "mr-racer/extracted\\exported\\meshes\\Boulders_low5_Group2_471.obj",
+      "bytes": 29371
+    },
+    {
+      "name": "Cube_005",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_005_472.obj",
+      "bytes": 39490
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_473.obj",
+      "bytes": 75687
+    },
+    {
+      "name": "fence_wire_a",
+      "path": "mr-racer/extracted\\exported\\meshes\\fence_wire_a_474.obj",
+      "bytes": 15208
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_475.obj",
+      "bytes": 3655
+    },
+    {
+      "name": "Plane.004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.004_476.obj",
+      "bytes": 348
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_477.obj",
+      "bytes": 7712
+    },
+    {
+      "name": "Body_43",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_43_478.obj",
+      "bytes": 239541
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_479.obj",
+      "bytes": 15015
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_480.obj",
+      "bytes": 14017
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_481.obj",
+      "bytes": 83574
+    },
+    {
+      "name": "Back Mat",
+      "path": "mr-racer/extracted\\exported\\meshes\\Back Mat_482.obj",
+      "bytes": 1240
+    },
+    {
+      "name": "Plane.003",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.003_483.obj",
+      "bytes": 386
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_484.obj",
+      "bytes": 2024
+    },
+    {
+      "name": "Cube.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.001_485.obj",
+      "bytes": 6774
+    },
+    {
+      "name": "Cylinder.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder.001_486.obj",
+      "bytes": 3350
+    },
+    {
+      "name": "Plane_02",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_02_487.obj",
+      "bytes": 326227
+    },
+    {
+      "name": "Back light",
+      "path": "mr-racer/extracted\\exported\\meshes\\Back light_488.obj",
+      "bytes": 2124
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_489.obj",
+      "bytes": 32419
+    },
+    {
+      "name": "Regroup02",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup02_490.obj",
+      "bytes": 5268
+    },
+    {
+      "name": "Circle.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle.001_491.obj",
+      "bytes": 172376
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_492.obj",
+      "bytes": 2388
+    },
+    {
+      "name": "Cube_004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_004_493.obj",
+      "bytes": 42725
+    },
+    {
+      "name": "Body_4",
+      "path": "mr-racer/extracted\\exported\\meshes\\Body_4_494.obj",
+      "bytes": 171150
+    },
+    {
+      "name": "Regroup14",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup14_495.obj",
+      "bytes": 46260
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_496.obj",
+      "bytes": 2406
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_497.obj",
+      "bytes": 2166
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_498.obj",
+      "bytes": 2438
+    },
+    {
+      "name": "Cylinder",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder_499.obj",
+      "bytes": 4346
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_500.obj",
+      "bytes": 1000
+    },
+    {
+      "name": "pCube13",
+      "path": "mr-racer/extracted\\exported\\meshes\\pCube13_501.obj",
+      "bytes": 9981
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_502.obj",
+      "bytes": 9075
+    },
+    {
+      "name": "Hybrid_1A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Hybrid_1A_503.obj",
+      "bytes": 133647
+    },
+    {
+      "name": "Glass",
+      "path": "mr-racer/extracted\\exported\\meshes\\Glass_504.obj",
+      "bytes": 5437
+    },
+    {
+      "name": "Regroup02",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup02_505.obj",
+      "bytes": 52530
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_506.obj",
+      "bytes": 81396
+    },
+    {
+      "name": "Logo",
+      "path": "mr-racer/extracted\\exported\\meshes\\Logo_507.obj",
+      "bytes": 38582
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_508.obj",
+      "bytes": 342
+    },
+    {
+      "name": "Plane.010",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.010_509.obj",
+      "bytes": 1052
+    },
+    {
+      "name": "Cube_002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_002_510.obj",
+      "bytes": 75096
+    },
+    {
+      "name": "Sedan_5B",
+      "path": "mr-racer/extracted\\exported\\meshes\\Sedan_5B_511.obj",
+      "bytes": 148454
+    },
+    {
+      "name": "Yellow plan01",
+      "path": "mr-racer/extracted\\exported\\meshes\\Yellow plan01_512.obj",
+      "bytes": 2008
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_513.obj",
+      "bytes": 2336
+    },
+    {
+      "name": "Sphere",
+      "path": "mr-racer/extracted\\exported\\meshes\\Sphere_514.obj",
+      "bytes": 9407
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_515.obj",
+      "bytes": 7256
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_516.obj",
+      "bytes": 358
+    },
+    {
+      "name": "Regroup06",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup06_517.obj",
+      "bytes": 11903
+    },
+    {
+      "name": "Plane.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.001_518.obj",
+      "bytes": 9099
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_519.obj",
+      "bytes": 102466
+    },
+    {
+      "name": "Plane.005",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.005_520.obj",
+      "bytes": 384
+    },
+    {
+      "name": "Regroup02",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup02_521.obj",
+      "bytes": 52430
+    },
+    {
+      "name": "Cube.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube.002_522.obj",
+      "bytes": 64515
+    },
+    {
+      "name": "Matte",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_523.obj",
+      "bytes": 118735
+    },
+    {
+      "name": "Circle.001",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle.001_524.obj",
+      "bytes": 171009
+    },
+    {
+      "name": "Plane.008",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.008_525.obj",
+      "bytes": 642
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_526.obj",
+      "bytes": 346
+    },
+    {
+      "name": "Matte_27",
+      "path": "mr-racer/extracted\\exported\\meshes\\Matte_27_527.obj",
+      "bytes": 248953
+    },
+    {
+      "name": "Plane",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane_528.obj",
+      "bytes": 14717
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_529.obj",
+      "bytes": 20185
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_530.obj",
+      "bytes": 20270
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_531.obj",
+      "bytes": 1556
+    },
+    {
+      "name": "Compact_4A",
+      "path": "mr-racer/extracted\\exported\\meshes\\Compact_4A_532.obj",
+      "bytes": 70047
+    },
+    {
+      "name": "Circle",
+      "path": "mr-racer/extracted\\exported\\meshes\\Circle_533.obj",
+      "bytes": 87138
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_534.obj",
+      "bytes": 6059
+    },
+    {
+      "name": "group_3",
+      "path": "mr-racer/extracted\\exported\\meshes\\group_3_535.obj",
+      "bytes": 80172
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_536.obj",
+      "bytes": 10251
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_537.obj",
+      "bytes": 11318
+    },
+    {
+      "name": "Boulders_low5:Group4",
+      "path": "mr-racer/extracted\\exported\\meshes\\Boulders_low5_Group4_538.obj",
+      "bytes": 25628
+    },
+    {
+      "name": "Regroup06",
+      "path": "mr-racer/extracted\\exported\\meshes\\Regroup06_539.obj",
+      "bytes": 84243
+    },
+    {
+      "name": "Cylinder",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder_540.obj",
+      "bytes": 6136
+    },
+    {
+      "name": "group_3",
+      "path": "mr-racer/extracted\\exported\\meshes\\group_3_541.obj",
+      "bytes": 80653
+    },
+    {
+      "name": "Exhaust",
+      "path": "mr-racer/extracted\\exported\\meshes\\Exhaust_542.obj",
+      "bytes": 50864
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_543.obj",
+      "bytes": 7952
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_544.obj",
+      "bytes": 2376
+    },
+    {
+      "name": "Taillights_57",
+      "path": "mr-racer/extracted\\exported\\meshes\\Taillights_57_545.obj",
+      "bytes": 2199
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_546.obj",
+      "bytes": 997
+    },
+    {
+      "name": "Boulders_low5:Group2",
+      "path": "mr-racer/extracted\\exported\\meshes\\Boulders_low5_Group2_547.obj",
+      "bytes": 16253
+    },
+    {
+      "name": "Plane.004",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.004_548.obj",
+      "bytes": 370
+    },
+    {
+      "name": "Cliff03LP",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cliff03LP_549.obj",
+      "bytes": 146564
+    },
+    {
+      "name": "Cube_003",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_003_550.obj",
+      "bytes": 34296
+    },
+    {
+      "name": "Cylinder",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cylinder_551.obj",
+      "bytes": 12191
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_552.obj",
+      "bytes": 2315
+    },
+    {
+      "name": "Cube",
+      "path": "mr-racer/extracted\\exported\\meshes\\Cube_553.obj",
+      "bytes": 2444
+    },
+    {
+      "name": "Plane.002",
+      "path": "mr-racer/extracted\\exported\\meshes\\Plane.002_554.obj",
+      "bytes": 24813
+    }
+  ],
+  "textures": [
+    {
+      "name": "LDR_LLL1_9",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_9_3.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "ChennaiGames-logo-PNG",
+      "path": "mr-racer/extracted\\exported\\textures\\ChennaiGames-logo-PNG_4.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Medium01",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium01_5.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_23",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_23_6.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_2",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_2_7.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_17",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_17_8.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_31",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_31_9.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_25",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_25_10.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_4",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_4_11.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_6",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_6_12.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_14",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_14_13.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_15",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_15_14.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "Medium05",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium05_15.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "SearchTex",
+      "path": "mr-racer/extracted\\exported\\textures\\SearchTex_16.png",
+      "w": 64,
+      "h": 16
+    },
+    {
+      "name": "Large02",
+      "path": "mr-racer/extracted\\exported\\textures\\Large02_17.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Thin01",
+      "path": "mr-racer/extracted\\exported\\textures\\Thin01_18.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_3",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_3_19.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_0",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_0_20.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_30",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_30_21.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_10",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_10_22.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "Medium03",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium03_23.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_16",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_16_24.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_24",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_24_25.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "Medium06",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium06_26.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Medium04",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium04_27.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_12",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_12_28.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_7",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_7_29.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_27",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_27_30.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_20",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_20_31.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_26",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_26_32.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "AreaTex",
+      "path": "mr-racer/extracted\\exported\\textures\\AreaTex_33.png",
+      "w": 160,
+      "h": 560
+    },
+    {
+      "name": "LDR_LLL1_18",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_18_34.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_19",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_19_35.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_1",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_1_36.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_13",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_13_37.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_21",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_21_38.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "final-logo",
+      "path": "mr-racer/extracted\\exported\\textures\\final-logo_39.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Thin02",
+      "path": "mr-racer/extracted\\exported\\textures\\Thin02_40.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_0",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_0_41.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "LDR_LLL1_5",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_5_42.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_8",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_8_43.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "Medium02",
+      "path": "mr-racer/extracted\\exported\\textures\\Medium02_44.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_22",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_22_45.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "BayerMatrix",
+      "path": "mr-racer/extracted\\exported\\textures\\BayerMatrix_46.png",
+      "w": 4,
+      "h": 4
+    },
+    {
+      "name": "LDR_LLL1_29",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_29_47.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "LDR_LLL1_11",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_11_48.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "Large01",
+      "path": "mr-racer/extracted\\exported\\textures\\Large01_49.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "LDR_LLL1_28",
+      "path": "mr-racer/extracted\\exported\\textures\\LDR_LLL1_28_50.png",
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "sactx-0-256x512-DXT5|BC3-11_GameOver-3dea2768",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x512-DXT5_BC3-11_GameOver-3dea2768_6.png",
+      "w": 256,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-512x512-DXT5|BC3-05_Settings_UI-704888a1",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-512x512-DXT5_BC3-05_Settings_UI-704888a1_7.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-256x256-DXT5|BC3-21_Preloader-cad0a891",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x256-DXT5_BC3-21_Preloader-cad0a891_8.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-512x512-DXT5|BC3-38_KeyboardLayout_Help-cd4f3557",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-512x512-DXT5_BC3-38_KeyboardLayout_Help-cd4f3557_9.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Loading_Bg",
+      "path": "mr-racer/extracted\\exported\\textures\\Loading_Bg_11.png",
+      "w": 512,
+      "h": 288
+    },
+    {
+      "name": "LoadingSlider",
+      "path": "mr-racer/extracted\\exported\\textures\\LoadingSlider_12.png",
+      "w": 102,
+      "h": 28
+    },
+    {
+      "name": "CharlesWright-Bold SDF Atlas",
+      "path": "mr-racer/extracted\\exported\\textures\\CharlesWright-Bold SDF Atlas_13.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "RussoOne-Regular SDF Atlas",
+      "path": "mr-racer/extracted\\exported\\textures\\RussoOne-Regular SDF Atlas_14.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "name": "sactx-0-128x256-DXT5|BC3-07_DailyRewards_UI-0d7e556a",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-128x256-DXT5_BC3-07_DailyRewards_UI-0d7e556a_19.png",
+      "w": 128,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-256x512-DXT5|BC3-16_ChallengeMode-136e485c",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x512-DXT5_BC3-16_ChallengeMode-136e485c_20.png",
+      "w": 256,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-256x256-DXT5|BC3-22_StarterPack-1bdd7db0",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x256-DXT5_BC3-22_StarterPack-1bdd7db0_21.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-256x256-DXT5|BC3-03_HeaderPanel_UI-22ff4c73",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x256-DXT5_BC3-03_HeaderPanel_UI-22ff4c73_22.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-512x256-DXT5|BC3-08_PlayerProfile_UI-3bc1eb40",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-512x256-DXT5_BC3-08_PlayerProfile_UI-3bc1eb40_23.png",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-256x256-DXT5|BC3-04_Store_UI-630a1779",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x256-DXT5_BC3-04_Store_UI-630a1779_24.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-1024x256-DXT5|BC3-19_GameModeThumbnail_UI-b84c6fcb",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-1024x256-DXT5_BC3-19_GameModeThumbnail_UI-b84c6fcb_25.png",
+      "w": 1024,
+      "h": 256
+    },
+    {
+      "name": "sactx-0-128x512-DXT5|BC3-19_GameMode_UI-c187429e",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-128x512-DXT5_BC3-19_GameMode_UI-c187429e_26.png",
+      "w": 128,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-1024x256-DXT5|BC3-20_Location_UI-ff39a9e2",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-1024x256-DXT5_BC3-20_Location_UI-ff39a9e2_27.png",
+      "w": 1024,
+      "h": 256
+    },
+    {
+      "name": "InputFieldBackground",
+      "path": "mr-racer/extracted\\exported\\textures\\InputFieldBackground_28.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "Login_Button",
+      "path": "mr-racer/extracted\\exported\\textures\\Login_Button_29.png",
+      "w": 64,
+      "h": 25
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_3_Right-X",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_3_Right-X_30.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Time trail_1",
+      "path": "mr-racer/extracted\\exported\\textures\\Time trail_1_31.png",
+      "w": 153,
+      "h": 256
+    },
+    {
+      "name": "rocks_ground_04_diff_1k",
+      "path": "mr-racer/extracted\\exported\\textures\\rocks_ground_04_diff_1k_32.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "natural-grass-texture-aerial-view-park_51195-1300",
+      "path": "mr-racer/extracted\\exported\\textures\\natural-grass-texture-aerial-view-park_51195-1300_33.png",
+      "w": 256,
+      "h": 128
+    },
+    {
+      "name": "Login_Button_Yellow",
+      "path": "mr-racer/extracted\\exported\\textures\\Login_Button_Yellow_34.png",
+      "w": 64,
+      "h": 25
+    },
+    {
+      "name": "ProfilePicture_Default 1",
+      "path": "mr-racer/extracted\\exported\\textures\\ProfilePicture_Default 1_35.png",
+      "w": 62,
+      "h": 62
+    },
+    {
+      "name": "WaitingForOtherPlayers_LastLayer",
+      "path": "mr-racer/extracted\\exported\\textures\\WaitingForOtherPlayers_LastLayer_36.png",
+      "w": 128,
+      "h": 54
+    },
+    {
+      "name": "Cash_01",
+      "path": "mr-racer/extracted\\exported\\textures\\Cash_01_37.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Ping_03",
+      "path": "mr-racer/extracted\\exported\\textures\\Ping_03_38.png",
+      "w": 64,
+      "h": 49
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_0_Front+Z",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_0_Front_Z_39.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_5_Down-Y",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_5_Down-Y_40.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "NotConnected",
+      "path": "mr-racer/extracted\\exported\\textures\\NotConnected_41.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "BG",
+      "path": "mr-racer/extracted\\exported\\textures\\BG_42.png",
+      "w": 256,
+      "h": 128
+    },
+    {
+      "name": "SmallPixel",
+      "path": "mr-racer/extracted\\exported\\textures\\SmallPixel_43.png",
+      "w": 4,
+      "h": 4
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_2_Left+X",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_2_Left_X_44.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Fence_Texture2",
+      "path": "mr-racer/extracted\\exported\\textures\\Fence_Texture2_45.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "sponsor_default_image_v2",
+      "path": "mr-racer/extracted\\exported\\textures\\sponsor_default_image_v2_46.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "CG_cloud_PNG",
+      "path": "mr-racer/extracted\\exported\\textures\\CG_cloud_PNG_47.png",
+      "w": 64,
+      "h": 32
+    },
+    {
+      "name": "WaitingForOtherPlayers_TopLayer",
+      "path": "mr-racer/extracted\\exported\\textures\\WaitingForOtherPlayers_TopLayer_48.png",
+      "w": 128,
+      "h": 42
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_4_Up+Y",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_4_Up_Y_49.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "Ping_02",
+      "path": "mr-racer/extracted\\exported\\textures\\Ping_02_50.png",
+      "w": 64,
+      "h": 49
+    },
+    {
+      "name": "Loading",
+      "path": "mr-racer/extracted\\exported\\textures\\Loading_52.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "rock_08_diff_1k",
+      "path": "mr-racer/extracted\\exported\\textures\\rock_08_diff_1k_53.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Ping_01",
+      "path": "mr-racer/extracted\\exported\\textures\\Ping_01_54.png",
+      "w": 64,
+      "h": 49
+    },
+    {
+      "name": "InformationIcon_BG 1",
+      "path": "mr-racer/extracted\\exported\\textures\\InformationIcon_BG 1_55.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Epic_BlueSunset_Cam_1_Back-Z",
+      "path": "mr-racer/extracted\\exported\\textures\\Epic_BlueSunset_Cam_1_Back-Z_56.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "CG ID Reg Img PNG",
+      "path": "mr-racer/extracted\\exported\\textures\\CG ID Reg Img PNG_57.png",
+      "w": 64,
+      "h": 27
+    },
+    {
+      "name": "City-with-shadow1",
+      "path": "mr-racer/extracted\\exported\\textures\\City-with-shadow1_58.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "bubbles-1",
+      "path": "mr-racer/extracted\\exported\\textures\\bubbles-1_59.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "Career",
+      "path": "mr-racer/extracted\\exported\\textures\\Career_60.png",
+      "w": 153,
+      "h": 256
+    },
+    {
+      "name": "Off",
+      "path": "mr-racer/extracted\\exported\\textures\\Off_61.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "VHDecorationWood",
+      "path": "mr-racer/extracted\\exported\\textures\\VHDecorationWood_62.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Normal",
+      "path": "mr-racer/extracted\\exported\\textures\\Normal_63.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "CG_id",
+      "path": "mr-racer/extracted\\exported\\textures\\CG_id_64.png",
+      "w": 64,
+      "h": 26
+    },
+    {
+      "name": "On",
+      "path": "mr-racer/extracted\\exported\\textures\\On_65.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "sactx-0-512x512-DXT5|BC3-23_CareerRaceModeUI-2f03c4a9",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-512x512-DXT5_BC3-23_CareerRaceModeUI-2f03c4a9_33.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-128x64-DXT5|BC3-13_GamePlay_UI_Animation_Sprite-3d5e8f69",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-128x64-DXT5_BC3-13_GamePlay_UI_Animation_Sprite-3d5e8f69_34.png",
+      "w": 128,
+      "h": 64
+    },
+    {
+      "name": "sactx-0-512x1024-DXT5|BC3-10_ChallengeMode_Map-b690bdb3",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-512x1024-DXT5_BC3-10_ChallengeMode_Map-b690bdb3_35.png",
+      "w": 512,
+      "h": 1024
+    },
+    {
+      "name": "sactx-0-256x512-DXT5|BC3-18_Deselected_Cars-e0e145d7",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x512-DXT5_BC3-18_Deselected_Cars-e0e145d7_36.png",
+      "w": 256,
+      "h": 512
+    },
+    {
+      "name": "sactx-0-256x128-DXT5|BC3-28_CareerMode_UI-f3567e9c",
+      "path": "mr-racer/extracted\\exported\\textures\\sactx-0-256x128-DXT5_BC3-28_CareerMode_UI-f3567e9c_37.png",
+      "w": 256,
+      "h": 128
+    },
+    {
+      "name": "Knob",
+      "path": "mr-racer/extracted\\exported\\textures\\Knob_38.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Emoji_BG",
+      "path": "mr-racer/extracted\\exported\\textures\\Emoji_BG_39.png",
+      "w": 64,
+      "h": 46
+    },
+    {
+      "name": "Close_Icon 4",
+      "path": "mr-racer/extracted\\exported\\textures\\Close_Icon 4_40.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "9",
+      "path": "mr-racer/extracted\\exported\\textures\\9_41.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "12",
+      "path": "mr-racer/extracted\\exported\\textures\\12_42.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Global_Private_Highlight_Light",
+      "path": "mr-racer/extracted\\exported\\textures\\Global_Private_Highlight_Light_43.png",
+      "w": 64,
+      "h": 43
+    },
+    {
+      "name": "Ring_02",
+      "path": "mr-racer/extracted\\exported\\textures\\Ring_02_44.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "4",
+      "path": "mr-racer/extracted\\exported\\textures\\4_45.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "11",
+      "path": "mr-racer/extracted\\exported\\textures\\11_46.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "19",
+      "path": "mr-racer/extracted\\exported\\textures\\19_47.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Marble_04",
+      "path": "mr-racer/extracted\\exported\\textures\\Marble_04_48.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Sky_Day Sun Low SummerSky 3_Cam_2_Left+X",
+      "path": "mr-racer/extracted\\exported\\textures\\Sky_Day Sun Low SummerSky 3_Cam_2_Left_X_49.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "8",
+      "path": "mr-racer/extracted\\exported\\textures\\8_50.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Tile_04",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_04_51.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "Emoji_Icon",
+      "path": "mr-racer/extracted\\exported\\textures\\Emoji_Icon_52.png",
+      "w": 61,
+      "h": 64
+    },
+    {
+      "name": "Tile_03",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_03_53.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "UpgradetoVIP_Icon 1",
+      "path": "mr-racer/extracted\\exported\\textures\\UpgradetoVIP_Icon 1_54.png",
+      "w": 45,
+      "h": 64
+    },
+    {
+      "name": "Sky_Day Sun Low SummerSky 3_Cam_3_Right-X",
+      "path": "mr-racer/extracted\\exported\\textures\\Sky_Day Sun Low SummerSky 3_Cam_3_Right-X_55.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "star_02",
+      "path": "mr-racer/extracted\\exported\\textures\\star_02_56.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "3",
+      "path": "mr-racer/extracted\\exported\\textures\\3_57.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Hoster",
+      "path": "mr-racer/extracted\\exported\\textures\\Hoster_58.png",
+      "w": 32,
+      "h": 22
+    },
+    {
+      "name": "Tile_1",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_1_59.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "18",
+      "path": "mr-racer/extracted\\exported\\textures\\18_60.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "26",
+      "path": "mr-racer/extracted\\exported\\textures\\26_61.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Tile_2",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_2_62.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Side-Arrow 1",
+      "path": "mr-racer/extracted\\exported\\textures\\Side-Arrow 1_63.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Tile_0",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_0_64.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Tiles_02",
+      "path": "mr-racer/extracted\\exported\\textures\\Tiles_02_65.png",
+      "w": 64,
+      "h": 128
+    },
+    {
+      "name": "14",
+      "path": "mr-racer/extracted\\exported\\textures\\14_66.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "10",
+      "path": "mr-racer/extracted\\exported\\textures\\10_67.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Label",
+      "path": "mr-racer/extracted\\exported\\textures\\Label_68.png",
+      "w": 64,
+      "h": 25
+    },
+    {
+      "name": "Sky_Day Sun Low SummerSky 3_Cam_1_Back-Z",
+      "path": "mr-racer/extracted\\exported\\textures\\Sky_Day Sun Low SummerSky 3_Cam_1_Back-Z_69.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "20",
+      "path": "mr-racer/extracted\\exported\\textures\\20_70.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "17",
+      "path": "mr-racer/extracted\\exported\\textures\\17_71.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "AllAxis_Outline",
+      "path": "mr-racer/extracted\\exported\\textures\\AllAxis_Outline_72.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "24",
+      "path": "mr-racer/extracted\\exported\\textures\\24_73.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "5",
+      "path": "mr-racer/extracted\\exported\\textures\\5_74.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Tile_02",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_02_75.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "Settings_BG_Net 1",
+      "path": "mr-racer/extracted\\exported\\textures\\Settings_BG_Net 1_76.png",
+      "w": 16,
+      "h": 20
+    },
+    {
+      "name": "Spark_01",
+      "path": "mr-racer/extracted\\exported\\textures\\Spark_01_77.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "KickOut_Button",
+      "path": "mr-racer/extracted\\exported\\textures\\KickOut_Button_78.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Global",
+      "path": "mr-racer/extracted\\exported\\textures\\Global_79.png",
+      "w": 64,
+      "h": 44
+    },
+    {
+      "name": "Close_Button 4",
+      "path": "mr-racer/extracted\\exported\\textures\\Close_Button 4_80.png",
+      "w": 64,
+      "h": 60
+    },
+    {
+      "name": "BG_Selection",
+      "path": "mr-racer/extracted\\exported\\textures\\BG_Selection_81.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "0",
+      "path": "mr-racer/extracted\\exported\\textures\\0_82.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "WhiteCash_Icon",
+      "path": "mr-racer/extracted\\exported\\textures\\WhiteCash_Icon_83.png",
+      "w": 32,
+      "h": 25
+    },
+    {
+      "name": "Crown_BG",
+      "path": "mr-racer/extracted\\exported\\textures\\Crown_BG_84.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Lobby_01",
+      "path": "mr-racer/extracted\\exported\\textures\\Lobby_01_85.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Circle_BG",
+      "path": "mr-racer/extracted\\exported\\textures\\Circle_BG_86.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "PreviousWeekTopper",
+      "path": "mr-racer/extracted\\exported\\textures\\PreviousWeekTopper_87.png",
+      "w": 128,
+      "h": 64
+    },
+    {
+      "name": "Bet_Slot_StrokeGlow",
+      "path": "mr-racer/extracted\\exported\\textures\\Bet_Slot_StrokeGlow_88.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "13",
+      "path": "mr-racer/extracted\\exported\\textures\\13_89.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "15",
+      "path": "mr-racer/extracted\\exported\\textures\\15_90.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Sky_Day Sun Low SummerSky 3_Cam_0_Front+Z",
+      "path": "mr-racer/extracted\\exported\\textures\\Sky_Day Sun Low SummerSky 3_Cam_0_Front_Z_91.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "Gradient_Radial_Blur_V30",
+      "path": "mr-racer/extracted\\exported\\textures\\Gradient_Radial_Blur_V30_92.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Crown",
+      "path": "mr-racer/extracted\\exported\\textures\\Crown_93.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "CloseButton",
+      "path": "mr-racer/extracted\\exported\\textures\\CloseButton_94.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Globe_Icon",
+      "path": "mr-racer/extracted\\exported\\textures\\Globe_Icon_95.png",
+      "w": 40,
+      "h": 40
+    },
+    {
+      "name": "Glass",
+      "path": "mr-racer/extracted\\exported\\textures\\Glass_96.png",
+      "w": 64,
+      "h": 32
+    },
+    {
+      "name": "21",
+      "path": "mr-racer/extracted\\exported\\textures\\21_97.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "23",
+      "path": "mr-racer/extracted\\exported\\textures\\23_98.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Map-01",
+      "path": "mr-racer/extracted\\exported\\textures\\Map-01_99.png",
+      "w": 1024,
+      "h": 256
+    },
+    {
+      "name": "Bet_Slot",
+      "path": "mr-racer/extracted\\exported\\textures\\Bet_Slot_100.png",
+      "w": 32,
+      "h": 11
+    },
+    {
+      "name": "22",
+      "path": "mr-racer/extracted\\exported\\textures\\22_101.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "7",
+      "path": "mr-racer/extracted\\exported\\textures\\7_102.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "25",
+      "path": "mr-racer/extracted\\exported\\textures\\25_103.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Pin_RoundedCircle 1",
+      "path": "mr-racer/extracted\\exported\\textures\\Pin_RoundedCircle 1_104.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Bet_Slot_Highlight_Stroke",
+      "path": "mr-racer/extracted\\exported\\textures\\Bet_Slot_Highlight_Stroke_105.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "6",
+      "path": "mr-racer/extracted\\exported\\textures\\6_106.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "16",
+      "path": "mr-racer/extracted\\exported\\textures\\16_107.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "SmallPixel 1",
+      "path": "mr-racer/extracted\\exported\\textures\\SmallPixel 1_108.png",
+      "w": 4,
+      "h": 4
+    },
+    {
+      "name": "1",
+      "path": "mr-racer/extracted\\exported\\textures\\1_109.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "WallShadow",
+      "path": "mr-racer/extracted\\exported\\textures\\WallShadow_110.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "2",
+      "path": "mr-racer/extracted\\exported\\textures\\2_111.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Close_BG_Button 4",
+      "path": "mr-racer/extracted\\exported\\textures\\Close_BG_Button 4_112.png",
+      "w": 64,
+      "h": 59
+    },
+    {
+      "name": "BuildingImage",
+      "path": "mr-racer/extracted\\exported\\textures\\BuildingImage_113.png",
+      "w": 256,
+      "h": 128
+    },
+    {
+      "name": "Tile_3",
+      "path": "mr-racer/extracted\\exported\\textures\\Tile_3_114.png",
+      "w": 64,
+      "h": 64
+    },
+    {
+      "name": "Cotton Clouds SunSet 1__Cam_0_Front+Z",
+      "path": "mr-racer/extracted\\exported\\textures\\Cotton Clouds SunSet 1__Cam_0_Front_Z_47.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "capsule-glow",
+      "path": "mr-racer/extracted\\exported\\textures\\capsule-glow_48.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "traffic-indicator",
+      "path": "mr-racer/extracted\\exported\\textures\\traffic-indicator_49.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "Body_D_12",
+      "path": "mr-racer/extracted\\exported\\textures\\Body_D_12_50.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Leaf_01",
+      "path": "mr-racer/extracted\\exported\\textures\\Leaf_01_51.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "YellowFlare",
+      "path": "mr-racer/extracted\\exported\\textures\\YellowFlare_52.png",
+      "w": 128,
+      "h": 64
+    },
+    {
+      "name": "Matte_D_12",
+      "path": "mr-racer/extracted\\exported\\textures\\Matte_D_12_53.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "vignetteCorner_type1",
+      "path": "mr-racer/extracted\\exported\\textures\\vignetteCorner_type1_54.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "Target_UI_Eng",
+      "path": "mr-racer/extracted\\exported\\textures\\Target_UI_Eng_55.png",
+      "w": 256,
+      "h": 128
+    },
+    {
+      "name": "car",
+      "path": "mr-racer/extracted\\exported\\textures\\car_56.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "name": "02",
+      "path": "mr-racer/extracted\\exported\\textures\\02_57.png",
+      "w": 32,
+      "h": 64
+    },
+    {
+      "name": "05",
+      "path": "mr-racer/extracted\\exported\\textures\\05_58.png",
+      "w": 32,
+      "h": 64
+    },
+    {
+      "name": "Body_D_17",
+      "path": "mr-racer/extracted\\exported\\textures\\Body_D_17_59.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "name": "Explosion_v6",
+      "path": "mr-racer/extracted\\exported\\textures\\Explosion_v6_60.png",
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "Wheel_D_12",
+      "path": "mr-racer/extracted\\exported\\textures\\Wheel_D_12_61.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "name": "Body_D_52",
+      "path": "mr-racer/extracted\\exported\\textures\\Body_D_52_62.png",
+      "w": 512,
+      "h": 512
+    }
+  ],
+  "text": [
+    {
+      "name": "BillingMode",
+      "path": "mr-racer/extracted\\exported\\text\\BillingMode.json",
+      "size": 29
+    },
+    {
+      "name": "LineBreaking Leading Characters",
+      "path": "mr-racer/extracted\\exported\\text\\LineBreaking Leading Characters.txt",
+      "size": 107
+    },
+    {
+      "name": "LineBreaking Following Characters",
+      "path": "mr-racer/extracted\\exported\\text\\LineBreaking Following Characters.txt",
+      "size": 269
+    }
+  ],
+  "audio": [
+    {
+      "name": "CarEngineStart",
+      "path_id": 18,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.768979549407959,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CarEngineStart_18.m4a"
+    },
+    {
+      "name": "Panel_Slide_V2",
+      "path_id": 19,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.47020408511161804,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Panel_Slide_V2_19.m4a"
+    },
+    {
+      "name": "EarnedCash_V1",
+      "path_id": 20,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.1422221660614014,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\EarnedCash_V1_20.m4a"
+    },
+    {
+      "name": "UI_Button_Click",
+      "path_id": 21,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.20897959172725677,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\UI_Button_Click_21.m4a"
+    },
+    {
+      "name": "PaintTransition",
+      "path_id": 22,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1519954204559326,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\PaintTransition_22.m4a"
+    },
+    {
+      "name": "Button_Click 1",
+      "path_id": 23,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.36000001430511475,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Button_Click 1_23.m4a"
+    },
+    {
+      "name": "TotalCash_V1",
+      "path_id": 24,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.20897959172725677,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TotalCash_V1_24.m4a"
+    },
+    {
+      "name": "Explosion Prize",
+      "path_id": 25,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.9257142543792725,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Explosion Prize_25.m4a"
+    },
+    {
+      "name": "LeftUIPanelSound",
+      "path_id": 26,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.17557823657989502,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LeftUIPanelSound_26.m4a"
+    },
+    {
+      "name": "TextSound",
+      "path_id": 27,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.7314285635948181,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TextSound_27.m4a"
+    },
+    {
+      "name": "PanelSlide",
+      "path_id": 28,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.8620408177375793,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\PanelSlide_28.m4a"
+    },
+    {
+      "name": "ChaseUISound",
+      "path_id": 29,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.1085715293884277,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ChaseUISound_29.m4a"
+    },
+    {
+      "name": "CarEngineStop",
+      "path_id": 30,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 4.048979759216309,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CarEngineStop_30.m4a"
+    },
+    {
+      "name": "UI_Button_Slide",
+      "path_id": 31,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.31346938014030457,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\UI_Button_Slide_31.m4a"
+    },
+    {
+      "name": "Purchased",
+      "path_id": 32,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.8808163404464722,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Purchased_32.m4a"
+    },
+    {
+      "name": "BackButton",
+      "path_id": 33,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.5151927471160889,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BackButton_33.m4a"
+    },
+    {
+      "name": "GUI_Select_15",
+      "path_id": 34,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.4444444477558136,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GUI_Select_15_34.m4a"
+    },
+    {
+      "name": "Wheel_Selection",
+      "path_id": 35,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.39006802439689636,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Wheel_Selection_35.m4a"
+    },
+    {
+      "name": "LockStatus",
+      "path_id": 36,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.3395918309688568,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LockStatus_36.m4a"
+    },
+    {
+      "name": "NextButton",
+      "path_id": 37,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.47999998927116394,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NextButton_37.m4a"
+    },
+    {
+      "name": "PopUp",
+      "path_id": 38,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.5331745743751526,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\PopUp_38.m4a"
+    },
+    {
+      "name": "Upgrade",
+      "path_id": 39,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.75,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Upgrade_39.m4a"
+    },
+    {
+      "name": "CarSelection",
+      "path_id": 125,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.3395918309688568,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CarSelection_125.m4a"
+    },
+    {
+      "name": "UnlockStatus",
+      "path_id": 126,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.23510204255580902,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\UnlockStatus_126.m4a"
+    },
+    {
+      "name": "Button_Click",
+      "path_id": 127,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.31346938014030457,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Button_Click_127.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn4",
+      "path_id": 148,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2799999713897705,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn4_148.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn1",
+      "path_id": 149,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.4440816342830658,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn1_149.m4a"
+    },
+    {
+      "name": "FarmerJet_Looped",
+      "path_id": 150,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 7.862857341766357,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FarmerJet_Looped_150.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn2",
+      "path_id": 151,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.7836734652519226,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn2_151.m4a"
+    },
+    {
+      "name": "TrafficBus_Horn",
+      "path_id": 152,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5934693813323975,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficBus_Horn_152.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn",
+      "path_id": 153,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.4440816342830658,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn_153.m4a"
+    },
+    {
+      "name": "TrafficTruck_Horn",
+      "path_id": 154,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficTruck_Horn_154.m4a"
+    },
+    {
+      "name": "TrafficVan_Horn",
+      "path_id": 155,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.7575510144233704,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficVan_Horn_155.m4a"
+    },
+    {
+      "name": "GreenBirds_AmbientSound",
+      "path_id": 156,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 8.46367359161377,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GreenBirds_AmbientSound_156.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn5",
+      "path_id": 157,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.8359183669090271,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn5_157.m4a"
+    },
+    {
+      "name": "TrafficCar_Horn3",
+      "path_id": 158,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.123265266418457,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrafficCar_Horn3_158.m4a"
+    },
+    {
+      "name": "ambulance siren loopWAV",
+      "path_id": 159,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.818594217300415,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ambulance siren loopWAV_159.m4a"
+    },
+    {
+      "name": "Helicopter Loop",
+      "path_id": 25,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.3475736975669861,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Helicopter Loop_25.m4a"
+    },
+    {
+      "name": "Night_AmbientSound",
+      "path_id": 9,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.272653102874756,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Night_AmbientSound_9.m4a"
+    },
+    {
+      "name": "LetsChase",
+      "path_id": 733,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsChase_733.m4a"
+    },
+    {
+      "name": "GameOver",
+      "path_id": 734,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GameOver_734.m4a"
+    },
+    {
+      "name": "YouCanCrossTheLine",
+      "path_id": 735,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouCanCrossTheLine_735.m4a"
+    },
+    {
+      "name": "idle",
+      "path_id": 736,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.0,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\idle_736.m4a"
+    },
+    {
+      "name": "EatSleepNightDriveRepeat",
+      "path_id": 737,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.6571428775787354,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\EatSleepNightDriveRepeat_737.m4a"
+    },
+    {
+      "name": "SnowTheWhiteDevil",
+      "path_id": 738,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.272653102874756,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\SnowTheWhiteDevil_738.m4a"
+    },
+    {
+      "name": "Stunning",
+      "path_id": 739,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Stunning_739.m4a"
+    },
+    {
+      "name": "med_off",
+      "path_id": 740,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.037392258644104,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_off_740.m4a"
+    },
+    {
+      "name": "low_on",
+      "path_id": 741,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.8850340247154236,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_on_741.m4a"
+    },
+    {
+      "name": "YouWon",
+      "path_id": 742,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.018775463104248,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouWon_742.m4a"
+    },
+    {
+      "name": "high_on",
+      "path_id": 743,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.6561224460601807,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_on_743.m4a"
+    },
+    {
+      "name": "LetsTryAgain",
+      "path_id": 744,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3061224222183228,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsTryAgain_744.m4a"
+    },
+    {
+      "name": "ChallengeCompleted",
+      "path_id": 745,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6979591846466064,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ChallengeCompleted_745.m4a"
+    },
+    {
+      "name": "5",
+      "path_id": 746,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 6.504489898681641,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\5_746.m4a"
+    },
+    {
+      "name": "ThatsYourHighScore",
+      "path_id": 747,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6195918321609497,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ThatsYourHighScore_747.m4a"
+    },
+    {
+      "name": "Small_Hit",
+      "path_id": 748,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.750204086303711,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Small_Hit_748.m4a"
+    },
+    {
+      "name": "HeyHoney",
+      "path_id": 749,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9404081702232361,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\HeyHoney_749.m4a"
+    },
+    {
+      "name": "Fence_Plastic_Sound2",
+      "path_id": 750,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.959183692932129,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Fence_Plastic_Sound2_750.m4a"
+    },
+    {
+      "name": "SeeYouAtTheFinishLine",
+      "path_id": 751,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5151020288467407,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\SeeYouAtTheFinishLine_751.m4a"
+    },
+    {
+      "name": "BuyBetterCarToCompleteThisChallenge",
+      "path_id": 752,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.2391836643218994,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BuyBetterCarToCompleteThisChallenge_752.m4a"
+    },
+    {
+      "name": "GoodShow",
+      "path_id": 753,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GoodShow_753.m4a"
+    },
+    {
+      "name": "high_off",
+      "path_id": 754,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.6561224460601807,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_off_754.m4a"
+    },
+    {
+      "name": "YouAreToRaceMore",
+      "path_id": 755,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouAreToRaceMore_755.m4a"
+    },
+    {
+      "name": "Congratulations",
+      "path_id": 756,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.063673496246338,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Congratulations_756.m4a"
+    },
+    {
+      "name": "ItsAnArt",
+      "path_id": 757,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1755101680755615,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ItsAnArt_757.m4a"
+    },
+    {
+      "name": "maxRPM",
+      "path_id": 758,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.6561224460601807,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\maxRPM_758.m4a"
+    },
+    {
+      "name": "LetsRace",
+      "path_id": 759,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3061224222183228,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsRace_759.m4a"
+    },
+    {
+      "name": "YouLost",
+      "path_id": 760,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9665306210517883,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouLost_760.m4a"
+    },
+    {
+      "name": "Unstoppable",
+      "path_id": 761,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.750204086303711,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Unstoppable_761.m4a"
+    },
+    {
+      "name": "TryAgain",
+      "path_id": 762,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.332244873046875,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TryAgain_762.m4a"
+    },
+    {
+      "name": "Cheers",
+      "path_id": 763,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5151020288467407,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Cheers_763.m4a"
+    },
+    {
+      "name": "SpeedUp",
+      "path_id": 764,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1755101680755615,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\SpeedUp_764.m4a"
+    },
+    {
+      "name": "BetterLuckNextTime",
+      "path_id": 765,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.541224479675293,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BetterLuckNextTime_765.m4a"
+    },
+    {
+      "name": "Wow",
+      "path_id": 766,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1493877172470093,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Wow_766.m4a"
+    },
+    {
+      "name": "GreatnessAwaits",
+      "path_id": 767,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.9069387912750244,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GreatnessAwaits_767.m4a"
+    },
+    {
+      "name": "Inspirational_Beat",
+      "path_id": 768,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 31.45142936706543,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Inspirational_Beat_768.m4a"
+    },
+    {
+      "name": "YouCanDoIt",
+      "path_id": 769,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2016326189041138,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouCanDoIt_769.m4a"
+    },
+    {
+      "name": "GoGoGo",
+      "path_id": 770,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6979591846466064,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GoGoGo_770.m4a"
+    },
+    {
+      "name": "NewCarHorn_New",
+      "path_id": 771,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.3722448945045471,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NewCarHorn_New_771.m4a"
+    },
+    {
+      "name": "maxRPM",
+      "path_id": 772,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9297052025794983,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\maxRPM_772.m4a"
+    },
+    {
+      "name": "Skid_2",
+      "path_id": 773,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.5039228796958923,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Skid_2_773.m4a"
+    },
+    {
+      "name": "Amazing",
+      "path_id": 774,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.436734676361084,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Amazing_774.m4a"
+    },
+    {
+      "name": "PoliceSiereneLooped",
+      "path_id": 775,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0692970752716064,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\PoliceSiereneLooped_775.m4a"
+    },
+    {
+      "name": "high_on",
+      "path_id": 776,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.20535147190094,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_on_776.m4a"
+    },
+    {
+      "name": "Crashed",
+      "path_id": 777,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Crashed_777.m4a"
+    },
+    {
+      "name": "low_off",
+      "path_id": 778,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.031428575515747,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_off_778.m4a"
+    },
+    {
+      "name": "TakeUpTheNextChallenge",
+      "path_id": 779,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.9853061437606812,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TakeUpTheNextChallenge_779.m4a"
+    },
+    {
+      "name": "Small_Hit1",
+      "path_id": 780,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3583673238754272,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Small_Hit1_780.m4a"
+    },
+    {
+      "name": "MojorCrash1",
+      "path_id": 781,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.8024489879608154,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\MojorCrash1_781.m4a"
+    },
+    {
+      "name": "BornToPerform",
+      "path_id": 782,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.436734676361084,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BornToPerform_782.m4a"
+    },
+    {
+      "name": "7",
+      "path_id": 783,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.70938777923584,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\7_783.m4a"
+    },
+    {
+      "name": "Car_Horn_6",
+      "path_id": 784,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.29723355174064636,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Car_Horn_6_784.m4a"
+    },
+    {
+      "name": "ChallengeFailed",
+      "path_id": 785,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ChallengeFailed_785.m4a"
+    },
+    {
+      "name": "WelcomeMrRacer",
+      "path_id": 786,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.8808163404464722,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\WelcomeMrRacer_786.m4a"
+    },
+    {
+      "name": "NextChallengeUnlocked",
+      "path_id": 787,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.2204082012176514,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NextChallengeUnlocked_787.m4a"
+    },
+    {
+      "name": "Incredible",
+      "path_id": 788,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.7763265371322632,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Incredible_788.m4a"
+    },
+    {
+      "name": "low_off",
+      "path_id": 789,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0637868642807007,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_off_789.m4a"
+    },
+    {
+      "name": "high_on",
+      "path_id": 790,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9294557571411133,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_on_790.m4a"
+    },
+    {
+      "name": "med_on",
+      "path_id": 791,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.019569158554077,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_on_791.m4a"
+    },
+    {
+      "name": "CyberTruck",
+      "path_id": 792,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.1608164310455322,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CyberTruck_792.m4a"
+    },
+    {
+      "name": "Impressive",
+      "path_id": 793,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Impressive_793.m4a"
+    },
+    {
+      "name": "YouCanMakeIt",
+      "path_id": 794,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0710203647613525,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouCanMakeIt_794.m4a"
+    },
+    {
+      "name": "ItsEndlessFun",
+      "path_id": 795,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.750204086303711,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ItsEndlessFun_795.m4a"
+    },
+    {
+      "name": "BeFastAsLighting",
+      "path_id": 796,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.7763265371322632,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BeFastAsLighting_796.m4a"
+    },
+    {
+      "name": "FinishFastCantWait",
+      "path_id": 797,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.481632709503174,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FinishFastCantWait_797.m4a"
+    },
+    {
+      "name": "NextChallengeIsReady",
+      "path_id": 798,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.272653102874756,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NextChallengeIsReady_798.m4a"
+    },
+    {
+      "name": "YouAreSweet",
+      "path_id": 799,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.123265266418457,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouAreSweet_799.m4a"
+    },
+    {
+      "name": "OhMyGod",
+      "path_id": 800,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\OhMyGod_800.m4a"
+    },
+    {
+      "name": "HighScore",
+      "path_id": 801,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.332244873046875,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\HighScore_801.m4a"
+    },
+    {
+      "name": "Hummer",
+      "path_id": 802,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.1942856311798096,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Hummer_802.m4a"
+    },
+    {
+      "name": "MojorCrash",
+      "path_id": 803,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.7763265371322632,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\MojorCrash_803.m4a"
+    },
+    {
+      "name": "ASmoothRaceNeverMadeASkillfulRacer",
+      "path_id": 804,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.395918369293213,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ASmoothRaceNeverMadeASkillfulRacer_804.m4a"
+    },
+    {
+      "name": "FastAndFurious",
+      "path_id": 805,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6195918321609497,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FastAndFurious_805.m4a"
+    },
+    {
+      "name": "high_off",
+      "path_id": 806,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.20535147190094,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_off_806.m4a"
+    },
+    {
+      "name": "CoolUnderPressure",
+      "path_id": 807,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.541224479675293,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CoolUnderPressure_807.m4a"
+    },
+    {
+      "name": "FullThrottle",
+      "path_id": 808,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.332244873046875,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FullThrottle_808.m4a"
+    },
+    {
+      "name": "OurGearsArePackedAndReadyToGo",
+      "path_id": 809,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.66448974609375,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\OurGearsArePackedAndReadyToGo_809.m4a"
+    },
+    {
+      "name": "FewSecondsAwayV2",
+      "path_id": 810,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.645714282989502,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FewSecondsAwayV2_810.m4a"
+    },
+    {
+      "name": "Perfect",
+      "path_id": 811,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5151020288467407,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Perfect_811.m4a"
+    },
+    {
+      "name": "NeverStop",
+      "path_id": 812,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NeverStop_812.m4a"
+    },
+    {
+      "name": "med_off",
+      "path_id": 813,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.019569158554077,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_off_813.m4a"
+    },
+    {
+      "name": "RunningOutOfTime",
+      "path_id": 814,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6195918321609497,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\RunningOutOfTime_814.m4a"
+    },
+    {
+      "name": "low_on",
+      "path_id": 815,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.0314059257507324,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_on_815.m4a"
+    },
+    {
+      "name": "idle",
+      "path_id": 816,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 5.41848087310791,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\idle_816.m4a"
+    },
+    {
+      "name": "LoveDrivingAtNight",
+      "path_id": 817,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6195918321609497,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LoveDrivingAtNight_817.m4a"
+    },
+    {
+      "name": "MmmThatGood",
+      "path_id": 818,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.8808163404464722,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\MmmThatGood_818.m4a"
+    },
+    {
+      "name": "Fence_Plastic_Sound",
+      "path_id": 819,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9665306210517883,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Fence_Plastic_Sound_819.m4a"
+    },
+    {
+      "name": "YouDidIt",
+      "path_id": 820,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2016326189041138,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouDidIt_820.m4a"
+    },
+    {
+      "name": "NoWorriesJustEatSleepFreeRideRepeat",
+      "path_id": 821,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 4.649796009063721,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NoWorriesJustEatSleepFreeRideRepeat_821.m4a"
+    },
+    {
+      "name": "BelieveInTheAcceleratorNotInBrakes",
+      "path_id": 822,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.2130613327026367,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BelieveInTheAcceleratorNotInBrakes_822.m4a"
+    },
+    {
+      "name": "Electrc_Sound_Small_Piece",
+      "path_id": 823,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0274829864501953,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Electrc_Sound_Small_Piece_823.m4a"
+    },
+    {
+      "name": "BeachAir_AmientSound",
+      "path_id": 824,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 10.997550964355469,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BeachAir_AmientSound_824.m4a"
+    },
+    {
+      "name": "Landing_Slide",
+      "path_id": 825,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 112.79673767089844,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Landing_Slide_825.m4a"
+    },
+    {
+      "name": "ThatsSad",
+      "path_id": 826,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ThatsSad_826.m4a"
+    },
+    {
+      "name": "AsphaltSkid",
+      "path_id": 827,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.501337766647339,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\AsphaltSkid_827.m4a"
+    },
+    {
+      "name": "low_on",
+      "path_id": 828,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0637868642807007,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_on_828.m4a"
+    },
+    {
+      "name": "NoOneCanStopYou",
+      "path_id": 829,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6718367338180542,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NoOneCanStopYou_829.m4a"
+    },
+    {
+      "name": "med_on",
+      "path_id": 830,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9973922967910767,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_on_830.m4a"
+    },
+    {
+      "name": "NewHorn_1",
+      "path_id": 831,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.818412721157074,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NewHorn_1_831.m4a"
+    },
+    {
+      "name": "Skid",
+      "path_id": 832,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.6246258616447449,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Skid_832.m4a"
+    },
+    {
+      "name": "Oooohhhh",
+      "path_id": 833,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.227755069732666,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Oooohhhh_833.m4a"
+    },
+    {
+      "name": "ElectricFence",
+      "path_id": 834,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.5814512372016907,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ElectricFence_834.m4a"
+    },
+    {
+      "name": "Outstanding",
+      "path_id": 835,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.063673496246338,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Outstanding_835.m4a"
+    },
+    {
+      "name": "NightDriveIsAboutCommunicatingWithLights",
+      "path_id": 836,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.768979549407959,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NightDriveIsAboutCommunicatingWithLights_836.m4a"
+    },
+    {
+      "name": "WelcomeBack",
+      "path_id": 837,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\WelcomeBack_837.m4a"
+    },
+    {
+      "name": "YouAreMrRacer",
+      "path_id": 838,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.9853061437606812,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouAreMrRacer_838.m4a"
+    },
+    {
+      "name": "shift_4",
+      "path_id": 839,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.2133333384990692,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\shift_4_839.m4a"
+    },
+    {
+      "name": "3",
+      "path_id": 840,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 4.8146257400512695,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\3_840.m4a"
+    },
+    {
+      "name": "Small_hit_horn_sound",
+      "path_id": 841,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6021769046783447,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Small_hit_horn_sound_841.m4a"
+    },
+    {
+      "name": "TodayYourDay",
+      "path_id": 842,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.541224479675293,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TodayYourDay_842.m4a"
+    },
+    {
+      "name": "CanYouCompleteTheNextChallengeAsWell",
+      "path_id": 843,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.1942856311798096,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CanYouCompleteTheNextChallengeAsWell_843.m4a"
+    },
+    {
+      "name": "BeatHim",
+      "path_id": 844,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1493877172470093,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BeatHim_844.m4a"
+    },
+    {
+      "name": "DoYourBestBeatTheRest",
+      "path_id": 845,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.351020336151123,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\DoYourBestBeatTheRest_845.m4a"
+    },
+    {
+      "name": "Awesome",
+      "path_id": 846,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.227755069732666,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Awesome_846.m4a"
+    },
+    {
+      "name": "DontBlinkYourEyes",
+      "path_id": 847,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6718367338180542,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\DontBlinkYourEyes_847.m4a"
+    },
+    {
+      "name": "KeepTrying",
+      "path_id": 848,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.227755069732666,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\KeepTrying_848.m4a"
+    },
+    {
+      "name": "BeFastToBeFirst",
+      "path_id": 849,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.8808163404464722,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BeFastToBeFirst_849.m4a"
+    },
+    {
+      "name": "NewRecord",
+      "path_id": 850,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NewRecord_850.m4a"
+    },
+    {
+      "name": "Greeeeeaaaatttt",
+      "path_id": 851,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.018775463104248,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Greeeeeaaaatttt_851.m4a"
+    },
+    {
+      "name": "LetsGoToYourFirstRide",
+      "path_id": 852,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.272653102874756,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsGoToYourFirstRide_852.m4a"
+    },
+    {
+      "name": "Retry",
+      "path_id": 853,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1493877172470093,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Retry_853.m4a"
+    },
+    {
+      "name": "GoodLuck",
+      "path_id": 854,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.541224479675293,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GoodLuck_854.m4a"
+    },
+    {
+      "name": "GreeeeeaaaattttJob",
+      "path_id": 855,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5673469305038452,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\GreeeeeaaaattttJob_855.m4a"
+    },
+    {
+      "name": "MojorCrash2",
+      "path_id": 856,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.2204082012176514,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\MojorCrash2_856.m4a"
+    },
+    {
+      "name": "TunnelTravellingSound",
+      "path_id": 857,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.082448959350586,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TunnelTravellingSound_857.m4a"
+    },
+    {
+      "name": "TrainYourself",
+      "path_id": 858,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.018775463104248,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TrainYourself_858.m4a"
+    },
+    {
+      "name": "YouAreAKingOfSnow",
+      "path_id": 859,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.0897958278656006,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouAreAKingOfSnow_859.m4a"
+    },
+    {
+      "name": "TimeOver",
+      "path_id": 860,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0971428155899048,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TimeOver_860.m4a"
+    },
+    {
+      "name": "JustMiss",
+      "path_id": 861,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1493877172470093,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\JustMiss_861.m4a"
+    },
+    {
+      "name": "DoWhatYaLike",
+      "path_id": 862,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 32.67918395996094,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\DoWhatYaLike_862.m4a"
+    },
+    {
+      "name": "LetsChaseHim",
+      "path_id": 863,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsChaseHim_863.m4a"
+    },
+    {
+      "name": "TimerTickA_10Sec",
+      "path_id": 864,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.5485714077949524,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TimerTickA_10Sec_864.m4a"
+    },
+    {
+      "name": "ArtOfPerfectSteering",
+      "path_id": 865,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.959183692932129,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ArtOfPerfectSteering_865.m4a"
+    },
+    {
+      "name": "ClaimYourDailyBonusNow",
+      "path_id": 866,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.063673496246338,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ClaimYourDailyBonusNow_866.m4a"
+    },
+    {
+      "name": "TimesUp",
+      "path_id": 867,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.0710203647613525,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TimesUp_867.m4a"
+    },
+    {
+      "name": "Skid_1",
+      "path_id": 868,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.7698866128921509,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Skid_1_868.m4a"
+    },
+    {
+      "name": "CheckPointCrossed",
+      "path_id": 869,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2016326189041138,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\CheckPointCrossed_869.m4a"
+    },
+    {
+      "name": "HurryUp",
+      "path_id": 870,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9404081702232361,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\HurryUp_870.m4a"
+    },
+    {
+      "name": "NewHorn_2",
+      "path_id": 871,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.44476190209388733,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NewHorn_2_871.m4a"
+    },
+    {
+      "name": "Car_Horn_7",
+      "path_id": 872,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.2972108721733093,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Car_Horn_7_872.m4a"
+    },
+    {
+      "name": "Sweet",
+      "path_id": 873,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Sweet_873.m4a"
+    },
+    {
+      "name": "YouAreAnAchiever",
+      "path_id": 874,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6718367338180542,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\YouAreAnAchiever_874.m4a"
+    },
+    {
+      "name": "2",
+      "path_id": 875,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.70938777923584,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\2_875.m4a"
+    },
+    {
+      "name": "Wonderful",
+      "path_id": 876,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.2538775205612183,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Wonderful_876.m4a"
+    },
+    {
+      "name": "BestOfTheBest",
+      "path_id": 877,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.5151020288467407,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BestOfTheBest_877.m4a"
+    },
+    {
+      "name": "TryNextChallenge",
+      "path_id": 878,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.6718367338180542,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TryNextChallenge_878.m4a"
+    },
+    {
+      "name": "NearMiss",
+      "path_id": 879,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.4348299205303192,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NearMiss_879.m4a"
+    },
+    {
+      "name": "NeverGiveUp",
+      "path_id": 880,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3061224222183228,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NeverGiveUp_880.m4a"
+    },
+    {
+      "name": "TimeToLead",
+      "path_id": 881,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3061224222183228,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\TimeToLead_881.m4a"
+    },
+    {
+      "name": "ItsYourDay",
+      "path_id": 882,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.4628571271896362,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ItsYourDay_882.m4a"
+    },
+    {
+      "name": "LetsGo",
+      "path_id": 883,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3061224222183228,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsGo_883.m4a"
+    },
+    {
+      "name": "IAmMariaYourAssistent",
+      "path_id": 884,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.5265305042266846,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\IAmMariaYourAssistent_884.m4a"
+    },
+    {
+      "name": "HoldDifferentPlayDifferent",
+      "path_id": 885,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.3248980045318604,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\HoldDifferentPlayDifferent_885.m4a"
+    },
+    {
+      "name": "BeLightAndHaveLongRide",
+      "path_id": 886,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.959183692932129,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BeLightAndHaveLongRide_886.m4a"
+    },
+    {
+      "name": "low_off",
+      "path_id": 887,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.8700226545333862,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\low_off_887.m4a"
+    },
+    {
+      "name": "high_off",
+      "path_id": 888,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9294784665107727,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\high_off_888.m4a"
+    },
+    {
+      "name": "NeverLookBack",
+      "path_id": 889,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.3844897747039795,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\NeverLookBack_889.m4a"
+    },
+    {
+      "name": "1",
+      "path_id": 890,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 5.773061275482178,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\1_890.m4a"
+    },
+    {
+      "name": "Hai",
+      "path_id": 891,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9926530718803406,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Hai_891.m4a"
+    },
+    {
+      "name": "med_off",
+      "path_id": 892,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.9973922967910767,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_off_892.m4a"
+    },
+    {
+      "name": "BewareOfOppositeSiders",
+      "path_id": 893,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.037550926208496,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\BewareOfOppositeSiders_893.m4a"
+    },
+    {
+      "name": "maxRPM",
+      "path_id": 894,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1206122636795044,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\maxRPM_894.m4a"
+    },
+    {
+      "name": "Fence_Plastic_Sound1",
+      "path_id": 895,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 0.3395918309688568,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Fence_Plastic_Sound1_895.m4a"
+    },
+    {
+      "name": "Batmobile",
+      "path_id": 896,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 6.530612468719482,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\Batmobile_896.m4a"
+    },
+    {
+      "name": "FinishHim",
+      "path_id": 897,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.1755101680755615,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\FinishHim_897.m4a"
+    },
+    {
+      "name": "LetsExploreYourGarage",
+      "path_id": 898,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 2.272653102874756,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\LetsExploreYourGarage_898.m4a"
+    },
+    {
+      "name": "ForeverInstrumental_Artlist",
+      "path_id": 899,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 33.12326431274414,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ForeverInstrumental_Artlist_899.m4a"
+    },
+    {
+      "name": "ChallengeIsNotEasyUpgradeNow",
+      "path_id": 900,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 3.1608164310455322,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\ChallengeIsNotEasyUpgradeNow_900.m4a"
+    },
+    {
+      "name": "med_on",
+      "path_id": 901,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.037392258644104,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\med_on_901.m4a"
+    },
+    {
+      "name": "idle",
+      "path_id": 902,
+      "channels": 1,
+      "frequency": 44100,
+      "length": 1.859387755393982,
+      "exported": "mr-racer/extracted\\exported\\audio_meta\\idle_902.m4a"
+    }
+  ],
+  "sprites": [
+    {
+      "name": "ChennaiGames-logo-PNG",
+      "path_id": 1765
+    },
+    {
+      "name": "final-logo",
+      "path_id": 1766
+    },
+    {
+      "name": "Close_Button",
+      "path_id": 41
+    },
+    {
+      "name": "KeyboardLayout",
+      "path_id": 42
+    },
+    {
+      "name": "Close_Icon 2",
+      "path_id": 43
+    },
+    {
+      "name": "MovieIcon_UI",
+      "path_id": 44
+    },
+    {
+      "name": "Failed_Tick_OutlineImage",
+      "path_id": 45
+    },
+    {
+      "name": "VolumeIcon",
+      "path_id": 46
+    },
+    {
+      "name": "StrokeMiddle",
+      "path_id": 47
+    },
+    {
+      "name": "Close_Icon",
+      "path_id": 48
+    },
+    {
+      "name": "Close_Icon",
+      "path_id": 49
+    },
+    {
+      "name": "GraphicsQuality_BG_Shadow",
+      "path_id": 50
+    },
+    {
+      "name": "ArrowForVolumeControl",
+      "path_id": 51
+    },
+    {
+      "name": "Arrow",
+      "path_id": 52
+    },
+    {
+      "name": "Settings_OnOff_Button",
+      "path_id": 53
+    },
+    {
+      "name": "Selected_Icon",
+      "path_id": 54
+    },
+    {
+      "name": "VolumeBGDark",
+      "path_id": 55
+    },
+    {
+      "name": "Close_BG_Button 2",
+      "path_id": 56
+    },
+    {
+      "name": "Settings_LeftRounded_Button",
+      "path_id": 57
+    },
+    {
+      "name": "Loading_Bg",
+      "path_id": 58
+    },
+    {
+      "name": "Reflection_05",
+      "path_id": 59
+    },
+    {
+      "name": "Tick",
+      "path_id": 60
+    },
+    {
+      "name": "Score_Button_Small",
+      "path_id": 61
+    },
+    {
+      "name": "SettingsSliderHiglight",
+      "path_id": 62
+    },
+    {
+      "name": "Settings_RightRounded_Selected_Button",
+      "path_id": 63
+    },
+    {
+      "name": "FinalHighScore",
+      "path_id": 64
+    },
+    {
+      "name": "Knob_UI_03",
+      "path_id": 65
+    },
+    {
+      "name": "UserXPlevelSlider_Fill 3",
+      "path_id": 66
+    },
+    {
+      "name": "Glow",
+      "path_id": 67
+    },
+    {
+      "name": "FullLogo",
+      "path_id": 68
+    },
+    {
+      "name": "Settings_MiddleRounded_Button",
+      "path_id": 69
+    },
+    {
+      "name": "Close_Button 2",
+      "path_id": 70
+    },
+    {
+      "name": "SmallPixel 2",
+      "path_id": 71
+    },
+    {
+      "name": "FeedBack 2",
+      "path_id": 72
+    },
+    {
+      "name": "VolumeMute_Icon",
+      "path_id": 73
+    },
+    {
+      "name": "GameOver_BG",
+      "path_id": 74
+    },
+    {
+      "name": "Watch_ad",
+      "path_id": 75
+    },
+    {
+      "name": "VolumeButtonDropShadow",
+      "path_id": 76
+    },
+    {
+      "name": "Flare",
+      "path_id": 77
+    },
+    {
+      "name": "GotIt_Button 2",
+      "path_id": 78
+    },
+    {
+      "name": "Previous HighScore",
+      "path_id": 79
+    },
+    {
+      "name": "Camera_BackButton",
+      "path_id": 80
+    },
+    {
+      "name": "GraphicsQuality_BG",
+      "path_id": 81
+    },
+    {
+      "name": "Camera_BackButton 1",
+      "path_id": 82
+    },
+    {
+      "name": "HeaderBG",
+      "path_id": 83
+    },
+    {
+      "name": "Failed",
+      "path_id": 84
+    },
+    {
+      "name": "Money_Icon 1",
+      "path_id": 85
+    },
+    {
+      "name": "NextChallengeMission",
+      "path_id": 86
+    },
+    {
+      "name": "Close_Button",
+      "path_id": 87
+    },
+    {
+      "name": "Pause_Button_HL 1",
+      "path_id": 88
+    },
+    {
+      "name": "SettingsStroke",
+      "path_id": 89
+    },
+    {
+      "name": "Replay_Icon",
+      "path_id": 90
+    },
+    {
+      "name": "Settings_BG_Net 1",
+      "path_id": 91
+    },
+    {
+      "name": "leaderboard-icon 1",
+      "path_id": 92
+    },
+    {
+      "name": "VolumeKnob_BG",
+      "path_id": 93
+    },
+    {
+      "name": "Settings_RightRounded_Button",
+      "path_id": 94
+    },
+    {
+      "name": "Close_BG_Button",
+      "path_id": 95
+    },
+    {
+      "name": "Camera_BackButton",
+      "path_id": 96
+    },
+    {
+      "name": "Score_Button_Large",
+      "path_id": 97
+    },
+    {
+      "name": "LoadingSlider",
+      "path_id": 98
+    },
+    {
+      "name": "Settings_BG_Net",
+      "path_id": 99
+    },
+    {
+      "name": "MobileLayout",
+      "path_id": 100
+    },
+    {
+      "name": "Bottom_Button",
+      "path_id": 101
+    },
+    {
+      "name": "SliderHighLight_Icon",
+      "path_id": 102
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 103
+    },
+    {
+      "name": "Close_BG_Button 2",
+      "path_id": 104
+    },
+    {
+      "name": "Home_Icon",
+      "path_id": 105
+    },
+    {
+      "name": "Failed_Tick_OutlineImage 1",
+      "path_id": 106
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 107
+    },
+    {
+      "name": "Settings_OnOff_BG_Button",
+      "path_id": 108
+    },
+    {
+      "name": "Sliderbg_Icon",
+      "path_id": 109
+    },
+    {
+      "name": "VolumeBG",
+      "path_id": 110
+    },
+    {
+      "name": "Garage_Icon",
+      "path_id": 111
+    },
+    {
+      "name": "SmallPixel 2",
+      "path_id": 112
+    },
+    {
+      "name": "2XcashDoubler",
+      "path_id": 113
+    },
+    {
+      "name": "Crown_Icon",
+      "path_id": 114
+    },
+    {
+      "name": "Settings_MiddleRounded_Selected_Button",
+      "path_id": 115
+    },
+    {
+      "name": "BG_GLOW",
+      "path_id": 116
+    },
+    {
+      "name": "Clouds_BG",
+      "path_id": 117
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 118
+    },
+    {
+      "name": "Camera_BackButton_Touch 1",
+      "path_id": 119
+    },
+    {
+      "name": "DeslectedICon",
+      "path_id": 120
+    },
+    {
+      "name": "GamePause_BG",
+      "path_id": 121
+    },
+    {
+      "name": "InputFieldBackground",
+      "path_id": 86
+    },
+    {
+      "name": "Login_Button",
+      "path_id": 87
+    },
+    {
+      "name": "FreeRide_Icon",
+      "path_id": 88
+    },
+    {
+      "name": "HeaderBG",
+      "path_id": 89
+    },
+    {
+      "name": "GamePause_BG 2",
+      "path_id": 90
+    },
+    {
+      "name": "ButtonBottom_BG &HeaderBG 1",
+      "path_id": 91
+    },
+    {
+      "name": "Paints_Collection",
+      "path_id": 92
+    },
+    {
+      "name": "WhiteCash_Icon",
+      "path_id": 93
+    },
+    {
+      "name": "Reflection_05",
+      "path_id": 94
+    },
+    {
+      "name": "CurrentExperience_Icon",
+      "path_id": 95
+    },
+    {
+      "name": "Chase",
+      "path_id": 96
+    },
+    {
+      "name": "InformationIcon 1",
+      "path_id": 97
+    },
+    {
+      "name": "SliderCar",
+      "path_id": 98
+    },
+    {
+      "name": "Bottom_Button",
+      "path_id": 99
+    },
+    {
+      "name": "Logo_withMR_HighLight",
+      "path_id": 100
+    },
+    {
+      "name": "Night",
+      "path_id": 101
+    },
+    {
+      "name": "Button_Selected 1",
+      "path_id": 102
+    },
+    {
+      "name": "Slot_ForeGround_Image",
+      "path_id": 103
+    },
+    {
+      "name": "Cash_Image",
+      "path_id": 104
+    },
+    {
+      "name": "Settings_BG_Net 2",
+      "path_id": 105
+    },
+    {
+      "name": "LocationBG",
+      "path_id": 106
+    },
+    {
+      "name": "Draco_White_Image",
+      "path_id": 107
+    },
+    {
+      "name": "StarterPack_Header_BG",
+      "path_id": 108
+    },
+    {
+      "name": "TimeTrial_Icon",
+      "path_id": 109
+    },
+    {
+      "name": "Time trail_1",
+      "path_id": 110
+    },
+    {
+      "name": "Clouds_03",
+      "path_id": 111
+    },
+    {
+      "name": "PinShadow",
+      "path_id": 112
+    },
+    {
+      "name": "Movie_Icon",
+      "path_id": 113
+    },
+    {
+      "name": "CurrentSelectedPin",
+      "path_id": 114
+    },
+    {
+      "name": "SlotYellowButton 1",
+      "path_id": 115
+    },
+    {
+      "name": "Close_Button 3",
+      "path_id": 116
+    },
+    {
+      "name": "Login_Button_Yellow",
+      "path_id": 117
+    },
+    {
+      "name": "ProfilePicture_Default 1",
+      "path_id": 118
+    },
+    {
+      "name": "DownArrowIcon 1",
+      "path_id": 119
+    },
+    {
+      "name": "WaitingForOtherPlayers_LastLayer",
+      "path_id": 120
+    },
+    {
+      "name": "City_Icon",
+      "path_id": 121
+    },
+    {
+      "name": "Money_Icon 1",
+      "path_id": 122
+    },
+    {
+      "name": "Close_BG_Button 2",
+      "path_id": 123
+    },
+    {
+      "name": "Slot_BackGround_Image",
+      "path_id": 124
+    },
+    {
+      "name": "Ping_03",
+      "path_id": 125
+    },
+    {
+      "name": "ChallengesCompleted_Icon",
+      "path_id": 126
+    },
+    {
+      "name": "Slot04_Image",
+      "path_id": 127
+    },
+    {
+      "name": "Close_Button 2",
+      "path_id": 128
+    },
+    {
+      "name": "OneWay_Icon",
+      "path_id": 129
+    },
+    {
+      "name": "BG",
+      "path_id": 130
+    },
+    {
+      "name": "Helmet_Icon",
+      "path_id": 131
+    },
+    {
+      "name": "Night 1",
+      "path_id": 132
+    },
+    {
+      "name": "Buy_Button",
+      "path_id": 133
+    },
+    {
+      "name": "Garage_Icon 1",
+      "path_id": 134
+    },
+    {
+      "name": "PinMiddle",
+      "path_id": 135
+    },
+    {
+      "name": "Camera_BackButton 1",
+      "path_id": 136
+    },
+    {
+      "name": "TwoWay_Button_Disable",
+      "path_id": 137
+    },
+    {
+      "name": "Briefcase_Image",
+      "path_id": 138
+    },
+    {
+      "name": "VIP_Image",
+      "path_id": 139
+    },
+    {
+      "name": "MaximumSurvivalTime_Icon",
+      "path_id": 140
+    },
+    {
+      "name": "DailyRewards_Time Overlap On BG",
+      "path_id": 141
+    },
+    {
+      "name": "Glow",
+      "path_id": 142
+    },
+    {
+      "name": "Carrier_Icon",
+      "path_id": 143
+    },
+    {
+      "name": "NumberOfRaces_Icon",
+      "path_id": 144
+    },
+    {
+      "name": "Lock_Icon",
+      "path_id": 145
+    },
+    {
+      "name": "Endless",
+      "path_id": 146
+    },
+    {
+      "name": "Clouds_02",
+      "path_id": 147
+    },
+    {
+      "name": "NotConnected",
+      "path_id": 148
+    },
+    {
+      "name": "NumberOfOvertakes_Icon",
+      "path_id": 149
+    },
+    {
+      "name": "Toggle_BG",
+      "path_id": 150
+    },
+    {
+      "name": "Car_Image",
+      "path_id": 151
+    },
+    {
+      "name": "TotalKmRide_Icon",
+      "path_id": 152
+    },
+    {
+      "name": "Lock_Icon_Big",
+      "path_id": 153
+    },
+    {
+      "name": "Settings_Icon_HighLight",
+      "path_id": 154
+    },
+    {
+      "name": "OneWay_Icon",
+      "path_id": 155
+    },
+    {
+      "name": "Close_Icon",
+      "path_id": 156
+    },
+    {
+      "name": "CareerMode_Icon",
+      "path_id": 157
+    },
+    {
+      "name": "Snow_Icon",
+      "path_id": 158
+    },
+    {
+      "name": "Mountainday",
+      "path_id": 159
+    },
+    {
+      "name": "Plus_Icon",
+      "path_id": 160
+    },
+    {
+      "name": "Logo_withMR_Default",
+      "path_id": 161
+    },
+    {
+      "name": "Toggle_Handler",
+      "path_id": 162
+    },
+    {
+      "name": "Store_BG 1",
+      "path_id": 163
+    },
+    {
+      "name": "Close_Icon 1",
+      "path_id": 164
+    },
+    {
+      "name": "Close_Button",
+      "path_id": 165
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 166
+    },
+    {
+      "name": "Pin_Tick",
+      "path_id": 167
+    },
+    {
+      "name": "Close_Button 1",
+      "path_id": 168
+    },
+    {
+      "name": "MountainDay_Icon",
+      "path_id": 169
+    },
+    {
+      "name": "UserXPlevelBG 1",
+      "path_id": 170
+    },
+    {
+      "name": "Plus_Icon",
+      "path_id": 171
+    },
+    {
+      "name": "DailyRewards_Content_BG",
+      "path_id": 172
+    },
+    {
+      "name": "Reflection_05",
+      "path_id": 173
+    },
+    {
+      "name": "SmallPixel 2",
+      "path_id": 174
+    },
+    {
+      "name": "City",
+      "path_id": 175
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 176
+    },
+    {
+      "name": "WaitingForOtherPlayers_TopLayer",
+      "path_id": 177
+    },
+    {
+      "name": "PinMark_White",
+      "path_id": 178
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 179
+    },
+    {
+      "name": "MaximumKmRide_Icon",
+      "path_id": 180
+    },
+    {
+      "name": "Camera_BackButto",
+      "path_id": 181
+    },
+    {
+      "name": "Settings_Icon",
+      "path_id": 182
+    },
+    {
+      "name": "Slot_Glow 2",
+      "path_id": 183
+    },
+    {
+      "name": "Close_BG_Button 3",
+      "path_id": 184
+    },
+    {
+      "name": "StarterMiniCar_Icon",
+      "path_id": 185
+    },
+    {
+      "name": "Camera_BackButton",
+      "path_id": 186
+    },
+    {
+      "name": "Slot_Glow 1",
+      "path_id": 187
+    },
+    {
+      "name": "ActivitySummary_Icon",
+      "path_id": 188
+    },
+    {
+      "name": "OneWay_Button_Enable",
+      "path_id": 189
+    },
+    {
+      "name": "Truck_Image",
+      "path_id": 190
+    },
+    {
+      "name": "Chase_Icon",
+      "path_id": 191
+    },
+    {
+      "name": "Car_Image 1",
+      "path_id": 192
+    },
+    {
+      "name": "Clouds_04",
+      "path_id": 193
+    },
+    {
+      "name": "Close_BG_Button 1",
+      "path_id": 194
+    },
+    {
+      "name": "PlayerProfWhiteSlider_Icon",
+      "path_id": 195
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 196
+    },
+    {
+      "name": "Night_Icon",
+      "path_id": 197
+    },
+    {
+      "name": "Flag_V7",
+      "path_id": 198
+    },
+    {
+      "name": "StarterRibbon_Icon",
+      "path_id": 199
+    },
+    {
+      "name": "Clouds_01",
+      "path_id": 200
+    },
+    {
+      "name": "Disabled_Button",
+      "path_id": 201
+    },
+    {
+      "name": "GameLogo_Button",
+      "path_id": 202
+    },
+    {
+      "name": "Forest_Icon",
+      "path_id": 203
+    },
+    {
+      "name": "CashImage_HEader",
+      "path_id": 204
+    },
+    {
+      "name": "UserXPlevelSlider_BG_03",
+      "path_id": 205
+    },
+    {
+      "name": "Lock_Icon_Big 1",
+      "path_id": 206
+    },
+    {
+      "name": "Close_Icon 1",
+      "path_id": 207
+    },
+    {
+      "name": "Toggle_Handler_Highlight",
+      "path_id": 208
+    },
+    {
+      "name": "Ping_02",
+      "path_id": 209
+    },
+    {
+      "name": "Day_Icon",
+      "path_id": 210
+    },
+    {
+      "name": "TwoWay_Button_Enable",
+      "path_id": 211
+    },
+    {
+      "name": "TwoWay_Icon",
+      "path_id": 212
+    },
+    {
+      "name": "empty-save-texture-room-light",
+      "path_id": 213
+    },
+    {
+      "name": "Free Ride",
+      "path_id": 214
+    },
+    {
+      "name": "Cash_Icon 2",
+      "path_id": 215
+    },
+    {
+      "name": "2X Doubler_Image",
+      "path_id": 216
+    },
+    {
+      "name": "MountainNight_Icon",
+      "path_id": 217
+    },
+    {
+      "name": "Close_Icon 2",
+      "path_id": 218
+    },
+    {
+      "name": "InnerShadow",
+      "path_id": 219
+    },
+    {
+      "name": "FadeOut 1",
+      "path_id": 220
+    },
+    {
+      "name": "UserXPlevelSlider_BG 1",
+      "path_id": 221
+    },
+    {
+      "name": "PlayerProfSlider_Icon",
+      "path_id": 222
+    },
+    {
+      "name": "Car_Icon",
+      "path_id": 223
+    },
+    {
+      "name": "RemoveAdds",
+      "path_id": 224
+    },
+    {
+      "name": "Mountian_Day_Icon",
+      "path_id": 225
+    },
+    {
+      "name": "Green_Icon",
+      "path_id": 226
+    },
+    {
+      "name": "BGglow_Image 1",
+      "path_id": 227
+    },
+    {
+      "name": "Clouds_01",
+      "path_id": 228
+    },
+    {
+      "name": "Next_Icon_ColorChange",
+      "path_id": 229
+    },
+    {
+      "name": "edit-button",
+      "path_id": 230
+    },
+    {
+      "name": "ActivitySummary_BG",
+      "path_id": 231
+    },
+    {
+      "name": "MaximumSpeed_Icon",
+      "path_id": 232
+    },
+    {
+      "name": "Loading",
+      "path_id": 233
+    },
+    {
+      "name": "Cash_Sack",
+      "path_id": 234
+    },
+    {
+      "name": "Endless_Icon",
+      "path_id": 235
+    },
+    {
+      "name": "Ping_01",
+      "path_id": 236
+    },
+    {
+      "name": "Rims_Collection",
+      "path_id": 237
+    },
+    {
+      "name": "Snow_Icon",
+      "path_id": 238
+    },
+    {
+      "name": "InformationIcon_BG 1",
+      "path_id": 239
+    },
+    {
+      "name": "Snow",
+      "path_id": 240
+    },
+    {
+      "name": "MostExpensiveCars_Icon",
+      "path_id": 241
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 242
+    },
+    {
+      "name": "OneWay_Button_Disable",
+      "path_id": 243
+    },
+    {
+      "name": "Reflection_04",
+      "path_id": 244
+    },
+    {
+      "name": "Money_Briefcase_02",
+      "path_id": 245
+    },
+    {
+      "name": "ProfilePicture_Default",
+      "path_id": 246
+    },
+    {
+      "name": "CG ID Reg Img PNG",
+      "path_id": 247
+    },
+    {
+      "name": "Close_Button 1",
+      "path_id": 248
+    },
+    {
+      "name": "Cash_Icon 1",
+      "path_id": 249
+    },
+    {
+      "name": "Building_Icon",
+      "path_id": 250
+    },
+    {
+      "name": "SmallPixel_Orange",
+      "path_id": 251
+    },
+    {
+      "name": "BottomPanel",
+      "path_id": 252
+    },
+    {
+      "name": "Farm land",
+      "path_id": 253
+    },
+    {
+      "name": "TwoWay_Icon",
+      "path_id": 254
+    },
+    {
+      "name": "Mountian_Night_Icon",
+      "path_id": 255
+    },
+    {
+      "name": "Offer_Stamp",
+      "path_id": 256
+    },
+    {
+      "name": "Close_BG_Button",
+      "path_id": 257
+    },
+    {
+      "name": "Career",
+      "path_id": 258
+    },
+    {
+      "name": "CarFree_Image",
+      "path_id": 259
+    },
+    {
+      "name": "Off",
+      "path_id": 260
+    },
+    {
+      "name": "PinReflection",
+      "path_id": 261
+    },
+    {
+      "name": "Close_Icon 3",
+      "path_id": 262
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 263
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 264
+    },
+    {
+      "name": "Money_Briefcase_01",
+      "path_id": 265
+    },
+    {
+      "name": "Cash_Icon",
+      "path_id": 266
+    },
+    {
+      "name": "CG_id",
+      "path_id": 267
+    },
+    {
+      "name": "Clouds_02",
+      "path_id": 268
+    },
+    {
+      "name": "Challenge-map",
+      "path_id": 269
+    },
+    {
+      "name": "On",
+      "path_id": 270
+    },
+    {
+      "name": "UserXPlevelSlider_Fill 1",
+      "path_id": 271
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 272
+    },
+    {
+      "name": "Knob",
+      "path_id": 130
+    },
+    {
+      "name": "Emoji_BG",
+      "path_id": 131
+    },
+    {
+      "name": "RaceButton",
+      "path_id": 132
+    },
+    {
+      "name": "Star_BG-01",
+      "path_id": 133
+    },
+    {
+      "name": "Close_Icon 4",
+      "path_id": 134
+    },
+    {
+      "name": "03",
+      "path_id": 135
+    },
+    {
+      "name": "OverTakeComboBG_Black 1",
+      "path_id": 136
+    },
+    {
+      "name": "Global_Private_Highlight_Light",
+      "path_id": 137
+    },
+    {
+      "name": "08",
+      "path_id": 138
+    },
+    {
+      "name": "Flag-01",
+      "path_id": 139
+    },
+    {
+      "name": "Burno2",
+      "path_id": 140
+    },
+    {
+      "name": "Career_Final",
+      "path_id": 141
+    },
+    {
+      "name": "01",
+      "path_id": 142
+    },
+    {
+      "name": "Storm2",
+      "path_id": 143
+    },
+    {
+      "name": "Pin",
+      "path_id": 144
+    },
+    {
+      "name": "Emoji_Icon",
+      "path_id": 145
+    },
+    {
+      "name": "UpgradetoVIP_Icon 1",
+      "path_id": 146
+    },
+    {
+      "name": "13",
+      "path_id": 147
+    },
+    {
+      "name": "09",
+      "path_id": 148
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 149
+    },
+    {
+      "name": "FinishLine-01",
+      "path_id": 150
+    },
+    {
+      "name": "Hoster",
+      "path_id": 151
+    },
+    {
+      "name": "05",
+      "path_id": 152
+    },
+    {
+      "name": "Tile_1",
+      "path_id": 153
+    },
+    {
+      "name": "07",
+      "path_id": 154
+    },
+    {
+      "name": "Tile_2",
+      "path_id": 155
+    },
+    {
+      "name": "Side-Arrow 1",
+      "path_id": 156
+    },
+    {
+      "name": "Tile_0",
+      "path_id": 157
+    },
+    {
+      "name": "BestTimeStamp_Image",
+      "path_id": 158
+    },
+    {
+      "name": "Label",
+      "path_id": 159
+    },
+    {
+      "name": "SmallPixel 3",
+      "path_id": 160
+    },
+    {
+      "name": "Emoji_04",
+      "path_id": 161
+    },
+    {
+      "name": "AllAxis_Outline",
+      "path_id": 162
+    },
+    {
+      "name": "Emoji_03",
+      "path_id": 163
+    },
+    {
+      "name": "Settings_BG_Net 1",
+      "path_id": 164
+    },
+    {
+      "name": "OverTakeComboBG_YellowStroke 1",
+      "path_id": 165
+    },
+    {
+      "name": "FemaleRacer_BG",
+      "path_id": 166
+    },
+    {
+      "name": "KickOut_Button",
+      "path_id": 167
+    },
+    {
+      "name": "Global",
+      "path_id": 168
+    },
+    {
+      "name": "Emoji_08",
+      "path_id": 169
+    },
+    {
+      "name": "Close_Button 4",
+      "path_id": 170
+    },
+    {
+      "name": "BG_Selection",
+      "path_id": 171
+    },
+    {
+      "name": "Watch_ad",
+      "path_id": 172
+    },
+    {
+      "name": "Honey2",
+      "path_id": 173
+    },
+    {
+      "name": "Maximus2",
+      "path_id": 174
+    },
+    {
+      "name": "Pin_RoundedCircle",
+      "path_id": 175
+    },
+    {
+      "name": "WhiteCash_Icon",
+      "path_id": 176
+    },
+    {
+      "name": "Emoji_06",
+      "path_id": 177
+    },
+    {
+      "name": "Emoji_07",
+      "path_id": 178
+    },
+    {
+      "name": "SlotYellowButton 1",
+      "path_id": 179
+    },
+    {
+      "name": "Circle_BG",
+      "path_id": 180
+    },
+    {
+      "name": "Taurus2",
+      "path_id": 181
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 182
+    },
+    {
+      "name": "Forest_Icon",
+      "path_id": 183
+    },
+    {
+      "name": "Bae2",
+      "path_id": 184
+    },
+    {
+      "name": "Shadow2",
+      "path_id": 185
+    },
+    {
+      "name": "WhiteButton 2",
+      "path_id": 186
+    },
+    {
+      "name": "16",
+      "path_id": 187
+    },
+    {
+      "name": "Bet_Slot_StrokeGlow",
+      "path_id": 188
+    },
+    {
+      "name": "Bigfoot2",
+      "path_id": 189
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 190
+    },
+    {
+      "name": "14",
+      "path_id": 191
+    },
+    {
+      "name": "Cash_Icon 2",
+      "path_id": 192
+    },
+    {
+      "name": "12",
+      "path_id": 193
+    },
+    {
+      "name": "GameOver_WinnerStamp",
+      "path_id": 194
+    },
+    {
+      "name": "Emoji_01",
+      "path_id": 195
+    },
+    {
+      "name": "WhiteButton",
+      "path_id": 196
+    },
+    {
+      "name": "Bolt2",
+      "path_id": 197
+    },
+    {
+      "name": "Devil2",
+      "path_id": 198
+    },
+    {
+      "name": "LockImage_themeColor",
+      "path_id": 199
+    },
+    {
+      "name": "CloseButton",
+      "path_id": 200
+    },
+    {
+      "name": "Globe_Icon",
+      "path_id": 201
+    },
+    {
+      "name": "MovieIcon",
+      "path_id": 202
+    },
+    {
+      "name": "Emoji_02",
+      "path_id": 203
+    },
+    {
+      "name": "17",
+      "path_id": 204
+    },
+    {
+      "name": "Map-01",
+      "path_id": 205
+    },
+    {
+      "name": "Emoji_05",
+      "path_id": 206
+    },
+    {
+      "name": "06",
+      "path_id": 207
+    },
+    {
+      "name": "Bet_Slot",
+      "path_id": 208
+    },
+    {
+      "name": "Opponent_Vehicle-01",
+      "path_id": 209
+    },
+    {
+      "name": "Big Daddy2",
+      "path_id": 210
+    },
+    {
+      "name": "Draco2",
+      "path_id": 211
+    },
+    {
+      "name": "Road_Image",
+      "path_id": 212
+    },
+    {
+      "name": "10",
+      "path_id": 213
+    },
+    {
+      "name": "Metal X 2",
+      "path_id": 214
+    },
+    {
+      "name": "Preview_BG",
+      "path_id": 215
+    },
+    {
+      "name": "Information_BG-01",
+      "path_id": 216
+    },
+    {
+      "name": "Pin_RoundedCircle 1",
+      "path_id": 217
+    },
+    {
+      "name": "Bet_Slot_Highlight_Stroke",
+      "path_id": 218
+    },
+    {
+      "name": "02",
+      "path_id": 219
+    },
+    {
+      "name": "15",
+      "path_id": 220
+    },
+    {
+      "name": "Goblin2",
+      "path_id": 221
+    },
+    {
+      "name": "Knightmare2",
+      "path_id": 222
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 223
+    },
+    {
+      "name": "04",
+      "path_id": 224
+    },
+    {
+      "name": "OpponentSlots_BG",
+      "path_id": 225
+    },
+    {
+      "name": "Star_Icon-01",
+      "path_id": 226
+    },
+    {
+      "name": "Close_BG_Button 4",
+      "path_id": 227
+    },
+    {
+      "name": "MaleRacer_BG",
+      "path_id": 228
+    },
+    {
+      "name": "CareerModeMap",
+      "path_id": 229
+    },
+    {
+      "name": "11",
+      "path_id": 230
+    },
+    {
+      "name": "Tile_3",
+      "path_id": 231
+    },
+    {
+      "name": "vignetteCorner_type1_1",
+      "path_id": 162
+    },
+    {
+      "name": "vignetteCorner_type1_0",
+      "path_id": 163
+    },
+    {
+      "name": "vignetteCorner_type1_3",
+      "path_id": 164
+    },
+    {
+      "name": "Gray Rays Gradient",
+      "path_id": 165
+    },
+    {
+      "name": "Close_Button",
+      "path_id": 166
+    },
+    {
+      "name": "Close_Icon",
+      "path_id": 167
+    },
+    {
+      "name": "Trophy",
+      "path_id": 168
+    },
+    {
+      "name": "vignetteCorner_type1_2",
+      "path_id": 169
+    },
+    {
+      "name": "UISprite",
+      "path_id": 909
+    },
+    {
+      "name": "Background",
+      "path_id": 910
+    },
+    {
+      "name": "UIMask",
+      "path_id": 911
+    },
+    {
+      "name": "12",
+      "path_id": 912
+    },
+    {
+      "name": "SmallPixel 4",
+      "path_id": 913
+    },
+    {
+      "name": "Button_Unselected",
+      "path_id": 914
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 915
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 916
+    },
+    {
+      "name": "Camera_BackButton",
+      "path_id": 917
+    },
+    {
+      "name": "Upgrade_ClickableStroke",
+      "path_id": 918
+    },
+    {
+      "name": "22",
+      "path_id": 919
+    },
+    {
+      "name": "HighlightSpotImage",
+      "path_id": 920
+    },
+    {
+      "name": "26",
+      "path_id": 921
+    },
+    {
+      "name": "UpgradeIcon",
+      "path_id": 922
+    },
+    {
+      "name": "Brake_Hold",
+      "path_id": 923
+    },
+    {
+      "name": "14",
+      "path_id": 924
+    },
+    {
+      "name": "White1px",
+      "path_id": 925
+    },
+    {
+      "name": "BottomClick_Button",
+      "path_id": 926
+    },
+    {
+      "name": "UpgradeBG_Button",
+      "path_id": 927
+    },
+    {
+      "name": "ActivitySummary_BG 1",
+      "path_id": 928
+    },
+    {
+      "name": "GotIt_Button",
+      "path_id": 929
+    },
+    {
+      "name": "24",
+      "path_id": 930
+    },
+    {
+      "name": "LeftRight",
+      "path_id": 931
+    },
+    {
+      "name": "Left_PaintHighLight_Icon",
+      "path_id": 932
+    },
+    {
+      "name": "SlotYellowButton",
+      "path_id": 933
+    },
+    {
+      "name": "Gear",
+      "path_id": 934
+    },
+    {
+      "name": "HighSpeedinTime_UI",
+      "path_id": 935
+    },
+    {
+      "name": "Snow_Icon",
+      "path_id": 936
+    },
+    {
+      "name": "GamePauseHighLight",
+      "path_id": 937
+    },
+    {
+      "name": "HighlightSelectedFont",
+      "path_id": 938
+    },
+    {
+      "name": "18",
+      "path_id": 939
+    },
+    {
+      "name": "Close_Button 2",
+      "path_id": 940
+    },
+    {
+      "name": "7",
+      "path_id": 941
+    },
+    {
+      "name": "Distance",
+      "path_id": 942
+    },
+    {
+      "name": "CheckPoint_Pin",
+      "path_id": 943
+    },
+    {
+      "name": "Car8",
+      "path_id": 944
+    },
+    {
+      "name": "GamePauseGlow 1",
+      "path_id": 945
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 946
+    },
+    {
+      "name": "Bottom_Button",
+      "path_id": 947
+    },
+    {
+      "name": "GamePause_BG",
+      "path_id": 948
+    },
+    {
+      "name": "UserXPlevelSlider_Fill 2",
+      "path_id": 949
+    },
+    {
+      "name": "WomenWithFrame",
+      "path_id": 950
+    },
+    {
+      "name": "Flag_Icon",
+      "path_id": 951
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 952
+    },
+    {
+      "name": "Camera_BackButton_Touch",
+      "path_id": 953
+    },
+    {
+      "name": "17",
+      "path_id": 954
+    },
+    {
+      "name": "UpgradeIcon_HighLight",
+      "path_id": 955
+    },
+    {
+      "name": "20",
+      "path_id": 956
+    },
+    {
+      "name": "LightReflection",
+      "path_id": 957
+    },
+    {
+      "name": "WhiteNumberPlate_Final",
+      "path_id": 958
+    },
+    {
+      "name": "Wheel_1",
+      "path_id": 959
+    },
+    {
+      "name": "Camera_Stroke",
+      "path_id": 960
+    },
+    {
+      "name": "Slider_BG",
+      "path_id": 961
+    },
+    {
+      "name": "Flare_02",
+      "path_id": 962
+    },
+    {
+      "name": "Car7",
+      "path_id": 963
+    },
+    {
+      "name": "Clock_UI",
+      "path_id": 964
+    },
+    {
+      "name": "Empty",
+      "path_id": 965
+    },
+    {
+      "name": "Side-Arrow_Yellow_Left",
+      "path_id": 966
+    },
+    {
+      "name": "Light_Icon",
+      "path_id": 967
+    },
+    {
+      "name": "Light_Reflect",
+      "path_id": 968
+    },
+    {
+      "name": "Close_Icon 1",
+      "path_id": 969
+    },
+    {
+      "name": "TimeTrial_Icon",
+      "path_id": 970
+    },
+    {
+      "name": "FancyPack_Button-04-01",
+      "path_id": 971
+    },
+    {
+      "name": "Glow 1",
+      "path_id": 972
+    },
+    {
+      "name": "Target_UI_Top",
+      "path_id": 973
+    },
+    {
+      "name": "Car2",
+      "path_id": 974
+    },
+    {
+      "name": "9",
+      "path_id": 975
+    },
+    {
+      "name": "Selected",
+      "path_id": 976
+    },
+    {
+      "name": "19",
+      "path_id": 977
+    },
+    {
+      "name": "Next_Icon_ColorChange 1",
+      "path_id": 978
+    },
+    {
+      "name": "Horn",
+      "path_id": 979
+    },
+    {
+      "name": "Building_Icon",
+      "path_id": 980
+    },
+    {
+      "name": "BuyButton_no_HighLight",
+      "path_id": 981
+    },
+    {
+      "name": "Wheel_9",
+      "path_id": 982
+    },
+    {
+      "name": "Toast",
+      "path_id": 983
+    },
+    {
+      "name": "Brake",
+      "path_id": 984
+    },
+    {
+      "name": "Next_03",
+      "path_id": 985
+    },
+    {
+      "name": "BGglow_Image",
+      "path_id": 986
+    },
+    {
+      "name": "Upgrade_BG 1",
+      "path_id": 987
+    },
+    {
+      "name": "Wheel_2",
+      "path_id": 988
+    },
+    {
+      "name": "Paint",
+      "path_id": 989
+    },
+    {
+      "name": "Accel_Hold",
+      "path_id": 990
+    },
+    {
+      "name": "WhiteButton",
+      "path_id": 991
+    },
+    {
+      "name": "Wheel_10",
+      "path_id": 992
+    },
+    {
+      "name": "NumberBoard",
+      "path_id": 993
+    },
+    {
+      "name": "WheelHighLight_Icon",
+      "path_id": 994
+    },
+    {
+      "name": "Location_UI",
+      "path_id": 995
+    },
+    {
+      "name": "Accel",
+      "path_id": 996
+    },
+    {
+      "name": "White_New",
+      "path_id": 997
+    },
+    {
+      "name": "Endless_Icon",
+      "path_id": 998
+    },
+    {
+      "name": "remove-button_White",
+      "path_id": 999
+    },
+    {
+      "name": "Next_01",
+      "path_id": 1000
+    },
+    {
+      "name": "SmallPixel 2",
+      "path_id": 1001
+    },
+    {
+      "name": "Chase_Icon",
+      "path_id": 1002
+    },
+    {
+      "name": "Highlight-01",
+      "path_id": 1003
+    },
+    {
+      "name": "Camera_BackButton 2",
+      "path_id": 1004
+    },
+    {
+      "name": "Watch_ad",
+      "path_id": 1005
+    },
+    {
+      "name": "Side-Arrow_Yellow",
+      "path_id": 1006
+    },
+    {
+      "name": "8",
+      "path_id": 1007
+    },
+    {
+      "name": "Wheel_11",
+      "path_id": 1008
+    },
+    {
+      "name": "SmallPixel",
+      "path_id": 1009
+    },
+    {
+      "name": "WhiteButton 1",
+      "path_id": 1010
+    },
+    {
+      "name": "CarLocked-01",
+      "path_id": 1011
+    },
+    {
+      "name": "23",
+      "path_id": 1012
+    },
+    {
+      "name": "Wheel_4",
+      "path_id": 1013
+    },
+    {
+      "name": "ButtonBottom_BG &HeaderBG",
+      "path_id": 1014
+    },
+    {
+      "name": "Glow",
+      "path_id": 1015
+    },
+    {
+      "name": "Garage_Premium",
+      "path_id": 1016
+    },
+    {
+      "name": "FeedBack 1",
+      "path_id": 1017
+    },
+    {
+      "name": "WatchAd_Highlight",
+      "path_id": 1018
+    },
+    {
+      "name": "Toggle_Handler_Highlight",
+      "path_id": 1019
+    },
+    {
+      "name": "UIFoldoutClosed",
+      "path_id": 1020
+    },
+    {
+      "name": "Next_01_HighLight",
+      "path_id": 1021
+    },
+    {
+      "name": "Booster_Background",
+      "path_id": 1022
+    },
+    {
+      "name": "Back_Icon_ColorChange",
+      "path_id": 1023
+    },
+    {
+      "name": "Booster_Foreground",
+      "path_id": 1024
+    },
+    {
+      "name": "Deselected",
+      "path_id": 1025
+    },
+    {
+      "name": "DailyRewards_YellowButton 1",
+      "path_id": 1026
+    },
+    {
+      "name": "15",
+      "path_id": 1027
+    },
+    {
+      "name": "Camera_Black_Stroke",
+      "path_id": 1028
+    },
+    {
+      "name": "Wheel_Shadow",
+      "path_id": 1029
+    },
+    {
+      "name": "ChallengeMode_CheckPoint",
+      "path_id": 1030
+    },
+    {
+      "name": "SliderBG_Label",
+      "path_id": 1031
+    },
+    {
+      "name": "QuickRaceCar_Icon",
+      "path_id": 1032
+    },
+    {
+      "name": "Watch_ad",
+      "path_id": 1033
+    },
+    {
+      "name": "MaximumSurvivalTime_Icon",
+      "path_id": 1034
+    },
+    {
+      "name": "SmallPixel_Black",
+      "path_id": 1035
+    },
+    {
+      "name": "Bolt",
+      "path_id": 1036
+    },
+    {
+      "name": "Hand_Color",
+      "path_id": 1037
+    },
+    {
+      "name": "GotIt_Button 1",
+      "path_id": 1038
+    },
+    {
+      "name": "Mountian_Night_Icon",
+      "path_id": 1039
+    },
+    {
+      "name": "Car9",
+      "path_id": 1040
+    },
+    {
+      "name": "Fill",
+      "path_id": 1041
+    },
+    {
+      "name": "3",
+      "path_id": 1042
+    },
+    {
+      "name": "LockImage_themeColor 1",
+      "path_id": 1043
+    },
+    {
+      "name": "Close_Button 1",
+      "path_id": 1044
+    },
+    {
+      "name": "GotIt_Button 3",
+      "path_id": 1045
+    },
+    {
+      "name": "GO!_Text_Eng",
+      "path_id": 1046
+    },
+    {
+      "name": "Car13",
+      "path_id": 1047
+    },
+    {
+      "name": "WomenAvatar_Full",
+      "path_id": 1048
+    },
+    {
+      "name": "Handling_Icon",
+      "path_id": 1049
+    },
+    {
+      "name": "Pause_Button_HL",
+      "path_id": 1050
+    },
+    {
+      "name": "Shadow_New",
+      "path_id": 1051
+    },
+    {
+      "name": "SliderValue",
+      "path_id": 1052
+    },
+    {
+      "name": "4",
+      "path_id": 1053
+    },
+    {
+      "name": "Wheel_0",
+      "path_id": 1054
+    },
+    {
+      "name": "Disabled_Button 1",
+      "path_id": 1055
+    },
+    {
+      "name": "Brake_Icon",
+      "path_id": 1056
+    },
+    {
+      "name": "Forest_Icon",
+      "path_id": 1057
+    },
+    {
+      "name": "Next_Button",
+      "path_id": 1058
+    },
+    {
+      "name": "QuickRaceCarSelected_Icon",
+      "path_id": 1059
+    },
+    {
+      "name": "Back_Icon 1",
+      "path_id": 1060
+    },
+    {
+      "name": "Cash_Icon 1",
+      "path_id": 1061
+    },
+    {
+      "name": "UIFoldoutOpened",
+      "path_id": 1062
+    },
+    {
+      "name": "Toggle_Handler",
+      "path_id": 1063
+    },
+    {
+      "name": "Eye_Icon 1",
+      "path_id": 1064
+    },
+    {
+      "name": "OverTakeComboBG_Black",
+      "path_id": 1065
+    },
+    {
+      "name": "DownArrowIcon 1",
+      "path_id": 1066
+    },
+    {
+      "name": "Horn_Hold",
+      "path_id": 1067
+    },
+    {
+      "name": "Gradient_Stroke",
+      "path_id": 1068
+    },
+    {
+      "name": "1_Text",
+      "path_id": 1069
+    },
+    {
+      "name": "MaximumKmRide_Icon 1",
+      "path_id": 1070
+    },
+    {
+      "name": "2",
+      "path_id": 1071
+    },
+    {
+      "name": "Shadow_01",
+      "path_id": 1072
+    },
+    {
+      "name": "Carrier_Icon",
+      "path_id": 1073
+    },
+    {
+      "name": "Close_Icon 1",
+      "path_id": 1074
+    },
+    {
+      "name": "Car3",
+      "path_id": 1075
+    },
+    {
+      "name": "NumberOfOvertakes_Icon 1",
+      "path_id": 1076
+    },
+    {
+      "name": "UICheckMark",
+      "path_id": 1077
+    },
+    {
+      "name": "21",
+      "path_id": 1078
+    },
+    {
+      "name": "NoColor",
+      "path_id": 1079
+    },
+    {
+      "name": "Wheel_6",
+      "path_id": 1080
+    },
+    {
+      "name": "2_Text",
+      "path_id": 1081
+    },
+    {
+      "name": "Car0",
+      "path_id": 1082
+    },
+    {
+      "name": "Wheel_7",
+      "path_id": 1083
+    },
+    {
+      "name": "Car10",
+      "path_id": 1084
+    },
+    {
+      "name": "13",
+      "path_id": 1085
+    },
+    {
+      "name": "Skip_UI",
+      "path_id": 1086
+    },
+    {
+      "name": "BuyButton_no",
+      "path_id": 1087
+    },
+    {
+      "name": "10",
+      "path_id": 1088
+    },
+    {
+      "name": "Car4",
+      "path_id": 1089
+    },
+    {
+      "name": "Toggle_BG",
+      "path_id": 1090
+    },
+    {
+      "name": "Mountian_Day_Icon",
+      "path_id": 1091
+    },
+    {
+      "name": "11",
+      "path_id": 1092
+    },
+    {
+      "name": "Back_Icon",
+      "path_id": 1093
+    },
+    {
+      "name": "LeftRight_Hold",
+      "path_id": 1094
+    },
+    {
+      "name": "Slider_Icon",
+      "path_id": 1095
+    },
+    {
+      "name": "TextBG",
+      "path_id": 1096
+    },
+    {
+      "name": "120",
+      "path_id": 1097
+    },
+    {
+      "name": "Close_Button 1",
+      "path_id": 1098
+    },
+    {
+      "name": "LightGlow_Icon",
+      "path_id": 1099
+    },
+    {
+      "name": "Pin_Tick 1",
+      "path_id": 1100
+    },
+    {
+      "name": "Speed_Icon",
+      "path_id": 1101
+    },
+    {
+      "name": "Car1",
+      "path_id": 1102
+    },
+    {
+      "name": "GotIt_Button Touch",
+      "path_id": 1103
+    },
+    {
+      "name": "DownArrowIcon",
+      "path_id": 1104
+    },
+    {
+      "name": "Side-Arrow",
+      "path_id": 1105
+    },
+    {
+      "name": "PauseButton",
+      "path_id": 1106
+    },
+    {
+      "name": "Empty",
+      "path_id": 1107
+    },
+    {
+      "name": "Camera_Icon",
+      "path_id": 1108
+    },
+    {
+      "name": "FreeRide_Icon",
+      "path_id": 1109
+    },
+    {
+      "name": "Car6",
+      "path_id": 1110
+    },
+    {
+      "name": "Mr.RacerLock_Image - Copy",
+      "path_id": 1111
+    },
+    {
+      "name": "Close_BG_Button 2",
+      "path_id": 1112
+    },
+    {
+      "name": "WheelIcon",
+      "path_id": 1113
+    },
+    {
+      "name": "Movie-Studio-White_Icon 1",
+      "path_id": 1114
+    },
+    {
+      "name": "Stroke",
+      "path_id": 1115
+    },
+    {
+      "name": "Wheel_3",
+      "path_id": 1116
+    },
+    {
+      "name": "Next_02",
+      "path_id": 1117
+    },
+    {
+      "name": "CloseOvertake_UI",
+      "path_id": 1118
+    },
+    {
+      "name": "HighLight_Rectangle",
+      "path_id": 1119
+    },
+    {
+      "name": "Reflection_New",
+      "path_id": 1120
+    },
+    {
+      "name": "OverTakeCombo_UI",
+      "path_id": 1121
+    },
+    {
+      "name": "Stroke",
+      "path_id": 1122
+    },
+    {
+      "name": "CheckPointLine",
+      "path_id": 1123
+    },
+    {
+      "name": "UIElement8px",
+      "path_id": 1124
+    },
+    {
+      "name": "GameMode",
+      "path_id": 1125
+    },
+    {
+      "name": "6",
+      "path_id": 1126
+    },
+    {
+      "name": "Car11",
+      "path_id": 1127
+    },
+    {
+      "name": "ButtonBottom_BG &HeaderBG",
+      "path_id": 1128
+    },
+    {
+      "name": "SmallPixel_Yellow 1",
+      "path_id": 1129
+    },
+    {
+      "name": "GamePause_BG 1",
+      "path_id": 1130
+    },
+    {
+      "name": "Wheel_8",
+      "path_id": 1131
+    },
+    {
+      "name": "25",
+      "path_id": 1132
+    },
+    {
+      "name": "Left_Paint_Icon",
+      "path_id": 1133
+    },
+    {
+      "name": "GamePauseGlow",
+      "path_id": 1134
+    },
+    {
+      "name": "16",
+      "path_id": 1135
+    },
+    {
+      "name": "Close_Icon 2",
+      "path_id": 1136
+    },
+    {
+      "name": "SpeedBG",
+      "path_id": 1137
+    },
+    {
+      "name": "Button_Selected",
+      "path_id": 1138
+    },
+    {
+      "name": "Watch_ad",
+      "path_id": 1139
+    },
+    {
+      "name": "Bottom_Button",
+      "path_id": 1140
+    },
+    {
+      "name": "FancyPack_Final_04",
+      "path_id": 1141
+    },
+    {
+      "name": "Wheel",
+      "path_id": 1142
+    },
+    {
+      "name": "Close_BG_Button 3",
+      "path_id": 1143
+    },
+    {
+      "name": "Car12",
+      "path_id": 1144
+    },
+    {
+      "name": "SmallPixel 3",
+      "path_id": 1145
+    },
+    {
+      "name": "Helmet_Icon 1",
+      "path_id": 1146
+    },
+    {
+      "name": "Upgrade_BG",
+      "path_id": 1147
+    },
+    {
+      "name": "Stance_Icon",
+      "path_id": 1148
+    },
+    {
+      "name": "Gift Box.H07.2k",
+      "path_id": 1149
+    },
+    {
+      "name": "Wheel_5",
+      "path_id": 1150
+    },
+    {
+      "name": "Car14",
+      "path_id": 1151
+    },
+    {
+      "name": "Car5",
+      "path_id": 1152
+    },
+    {
+      "name": "3_Text",
+      "path_id": 1153
+    },
+    {
+      "name": "1",
+      "path_id": 1154
+    },
+    {
+      "name": "Clock",
+      "path_id": 1155
+    },
+    {
+      "name": "OverTakeComboBG_YellowStroke",
+      "path_id": 1156
+    },
+    {
+      "name": "Distance_BG",
+      "path_id": 1157
+    },
+    {
+      "name": "Cash_Icon",
+      "path_id": 1158
+    },
+    {
+      "name": "ScoreBG",
+      "path_id": 1159
+    },
+    {
+      "name": "CarIcon",
+      "path_id": 1160
+    },
+    {
+      "name": "LowTime_UI",
+      "path_id": 1161
+    },
+    {
+      "name": "0",
+      "path_id": 1162
+    },
+    {
+      "name": "5",
+      "path_id": 1163
+    },
+    {
+      "name": "SmallPixel 1",
+      "path_id": 1164
+    }
+  ],
+  "errors": [
+    {
+      "type": "Texture2D",
+      "id": 10,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 51,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 282,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 296,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 317,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 328,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 348,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 400,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 446,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 447,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 448,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 450,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    },
+    {
+      "type": "Texture2D",
+      "id": 451,
+      "err": "[Errno 13] Permission denied: 'D:/projects/car-race2/mr-racer/extracted/data'"
+    }
+  ],
+  "textures_total": 476,
+  "meshes_total": 351,
+  "audio_total": 209
+}

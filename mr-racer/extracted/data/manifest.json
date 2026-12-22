@@ -1,0 +1,74 @@
+[
+  {
+    "name": "data.unity3d",
+    "offset": 440,
+    "length": 13576544,
+    "path": "mr-racer/extracted/data\\data.unity3d"
+  },
+  {
+    "name": "resources.resource",
+    "offset": 13576984,
+    "length": 6812738,
+    "path": "mr-racer/extracted/data\\resources.resource"
+  },
+  {
+    "name": "RuntimeInitializeOnLoads.json",
+    "offset": 20389722,
+    "length": 2285,
+    "path": "mr-racer/extracted/data\\RuntimeInitializeOnLoads.json"
+  },
+  {
+    "name": "ScriptingAssemblies.json",
+    "offset": 20392007,
+    "length": 4512,
+    "path": "mr-racer/extracted/data\\ScriptingAssemblies.json"
+  },
+  {
+    "name": "sharedassets0.resource",
+    "offset": 20396519,
+    "length": 367536,
+    "path": "mr-racer/extracted/data\\sharedassets0.resource"
+  },
+  {
+    "name": "sharedassets2.resource",
+    "offset": 20764055,
+    "length": 18599,
+    "path": "mr-racer/extracted/data\\sharedassets2.resource"
+  },
+  {
+    "name": "sharedassets3.resource",
+    "offset": 20782654,
+    "length": 372175,
+    "path": "mr-racer/extracted/data\\sharedassets3.resource"
+  },
+  {
+    "name": "sharedassets5.resource",
+    "offset": 21154829,
+    "length": 8874,
+    "path": "mr-racer/extracted/data\\sharedassets5.resource"
+  },
+  {
+    "name": "sharedassets6.resource",
+    "offset": 21163703,
+    "length": 31591,
+    "path": "mr-racer/extracted/data\\sharedassets6.resource"
+  },
+  {
+    "name": "boot.config",
+    "offset": 21195294,
+    "length": 93,
+    "path": "mr-racer/extracted/data\\boot.config"
+  },
+  {
+    "name": "Il2CppData/Metadata/global-metadata.dat",
+    "offset": 21195387,
+    "length": 7664864,
+    "path": "mr-racer/extracted/data\\Il2CppData\\Metadata\\global-metadata.dat"
+  },
+  {
+    "name": "Resources/unity_default_resources",
+    "offset": 28860251,
+    "length": 607376,
+    "path": "mr-racer/extracted/data\\Resources\\unity_default_resources"
+  }
+]

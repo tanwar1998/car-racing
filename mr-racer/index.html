@@ -6,7 +6,27 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimal-ui, shrink-to-fit=no viewport-fit=cover" />
 	<title>MR RACER - Car Racing (Local)</title>
 	<style>
-		html, body { margin:0; padding:0; height:100%; width:100%; overflow:hidden; background:#000; }
+		html, body { margin:0; padding:0; height:100%; width:100%; overflow:hidden; background:#000; font-family: Arial, sans-serif; }
+		/* Local helper panel (does not touch game files) */
+		#local-tools {
+			position: fixed; top: 10px; right: 10px; z-index: 999999;
+			background: rgba(10,16,24,.88); color: #fff; border: 1px solid rgba(255,255,255,.18);
+			border-radius: 10px; padding: 10px; width: 280px; font-size: 12px; line-height: 1.35;
+			box-shadow: 0 8px 24px rgba(0,0,0,.35); backdrop-filter: blur(4px);
+		}
+		#local-tools h3 { margin: 0 0 8px; font-size: 13px; }
+		#local-tools .row { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; }
+		#local-tools button {
+			background:#1f8fff; color:#fff; border:0; border-radius:6px; padding:6px 8px; cursor:pointer; font-size:12px;
+		}
+		#local-tools button.secondary { background:#394554; }
+		#local-tools button:hover { filter: brightness(1.08); }
+		#local-tools .muted { color:#b9c6d6; }
+		#local-tools #lt-status { margin-top:6px; white-space: pre-wrap; color:#d7e7ff; min-height: 18px; }
+		#local-tools .small { font-size: 11px; color:#b9c6d6; margin-top:6px; }
+		#local-tools.collapsed .body { display:none; }
+		#local-tools .top { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+		#local-tools .top button { padding:4px 8px; }
 	</style>
 	<script>
 	window.config = {
@@ -34,6 +54,147 @@
 	</script>
 </head>
 <body>
+	<div id="local-tools">
+		<div class="top">
+			<h3>Local Runner Tools</h3>
+			<button id="lt-toggle" class="secondary" type="button">Hide</button>
+		</div>
+		<div class="body">
+			<div class="muted">Offline local copy. Use these best-effort unlock helpers after the game loads.</div>
+			<div class="row" style="margin-top:8px;">
+				<button id="lt-unlock" type="button">Try Unlock All</button>
+				<button id="lt-money" type="button">Try Add Money</button>
+				<button id="lt-ads" type="button">Remove Ads Flag</button>
+			</div>
+			<div class="row">
+				<button id="lt-reload" class="secondary" type="button">Reload</button>
+				<button id="lt-clear" class="secondary" type="button">Reset Save</button>
+			</div>
+			<div id="lt-status">Status: waiting for game...</div>
+			<div class="small">Tip: add <code>?unlock=1</code> to the URL to auto-run unlock attempts on load. If a button has no visible effect, the build may not expose that method; progress/save is still local.</div>
+		</div>
+	</div>
+
+	<script>
+	(function () {
+		const statusEl = document.getElementById('lt-status');
+		const setStatus = (msg) => { statusEl.textContent = 'Status: ' + msg; console.log('[LocalTools]', msg); };
+		const q = new URLSearchParams(location.search);
+		const wantAutoUnlock = q.get('unlock') === '1';
+
+		function getGame() { return window.unityGame || window.gameInstance || window.unityInstance || null; }
+
+		function trySendMessage(method, value) {
+			const game = getGame();
+			if (!game || typeof game.SendMessage !== 'function') return { ok:false, reason:'game-not-ready' };
+			// Try common Unity object names seen in builds / common patterns.
+			const objects = [
+				'GameManager','PlayerPrefsHandler','IAPManager','StoreManager','UIManager','MenuManager',
+				'GarageManager','GameController','Managers','Canvas','Main Camera'
+			];
+			let sent = 0;
+			for (const obj of objects) {
+				try {
+					if (typeof value === 'undefined') game.SendMessage(obj, method);
+					else game.SendMessage(obj, method, value);
+					sent++;
+				} catch (e) {
+					// ignore per-object misses
+				}
+			}
+			return { ok: sent > 0, sent };
+		}
+
+		function tryUnlockAll() {
+			const game = getGame();
+			if (!game) { setStatus('game not ready yet. Wait for the main menu, then try again.'); return; }
+			const methods = [
+				'UnLockEveryThing','UnlockEverything','unlockAllCars','UnlockAllCars','BuyUnlockAllCars',
+				'unlockAllGameModes','unlockAllLocations','unlockAllPaints','unlockAllWheels','unlockAllLights',
+				'SetUnlockAllCars','SetIsAllCarUnlocked','SetIsAllLocationUnlocked','SetIsUnlockedandUpgradeEverything',
+				'RemoveAds','SetRemoveAds','GetRemoveAds'
+			];
+			let total = 0;
+			for (const m of methods) {
+				const r = trySendMessage(m);
+				if (r.ok) total += r.sent;
+				// also try bool/int variants where sensible
+				try { game.SendMessage('PlayerPrefsHandler', m, 1); total++; } catch(e){}
+				try { game.SendMessage('GameManager', m, 1); total++; } catch(e){}
+			}
+			// Also set common local flags used by some wrappers
+			try { localStorage.setItem('remove_ads', '1'); localStorage.setItem('RemoveAds', '1'); total++; } catch(e){}
+			setStatus(total > 0
+				? 'Sent ' + total + ' unlock/remove-ads calls (best-effort). If nothing changed, try again from the garage/menu or restart.'
+				: 'No calls could be sent. Game may not expose unlock methods.');
+		}
+
+		function tryAddMoney() {
+			const game = getGame();
+			if (!game) { setStatus('game not ready yet.'); return; }
+			const methods = ['AddCash','AddMoney','GiveMoney','IAP_AddCash','OfferWall_AddCash','SetCashDoubler'];
+			const values = [1000000, 500000, 100000, 999999];
+			let total = 0;
+			for (const m of methods) {
+				for (const v of values) {
+					const r = trySendMessage(m, v);
+					if (r.ok) total += r.sent;
+				}
+			}
+			setStatus(total > 0 ? 'Sent money-related calls (best-effort). Check your in-game cash.' : 'Could not send money calls.');
+		}
+
+		function setRemoveAdsFlag() {
+			try {
+				localStorage.setItem('remove_ads','1');
+				localStorage.setItem('RemoveAds','1');
+				localStorage.setItem('removeads','1');
+				const r = trySendMessage('SetRemoveAds', 1);
+				setStatus('Set local remove-ads flags' + (r.ok ? ' and sent SetRemoveAds.' : '.') + ' (best-effort).');
+			} catch (e) {
+				setStatus('Could not set local flags: ' + e.message);
+			}
+		}
+
+		async function resetSave() {
+			if (!confirm('Reset local save data for this game? This clears localStorage/IndexedDB for this origin.')) return;
+			try { localStorage.clear(); sessionStorage.clear(); } catch(e) {}
+			try {
+				const dbs = indexedDB.databases ? await indexedDB.databases() : [];
+				for (const db of dbs) { if (db && db.name) indexedDB.deleteDatabase(db.name); }
+			} catch(e) {}
+			setStatus('Local save cleared. Reloading...');
+			setTimeout(() => location.reload(), 300);
+		}
+
+		document.getElementById('lt-unlock').addEventListener('click', tryUnlockAll);
+		document.getElementById('lt-money').addEventListener('click', tryAddMoney);
+		document.getElementById('lt-ads').addEventListener('click', setRemoveAdsFlag);
+		document.getElementById('lt-reload').addEventListener('click', () => location.reload());
+		document.getElementById('lt-clear').addEventListener('click', resetSave);
+		document.getElementById('lt-toggle').addEventListener('click', (e) => {
+			const box = document.getElementById('local-tools');
+			box.classList.toggle('collapsed');
+			e.target.textContent = box.classList.contains('collapsed') ? 'Show' : 'Hide';
+		});
+
+		// Wait for Unity to be ready
+		let tries = 0;
+		const timer = setInterval(() => {
+			tries++;
+			const game = getGame();
+			if (game) {
+				clearInterval(timer);
+				setStatus('game detected. Tools ready.' + (wantAutoUnlock ? ' Auto-unlock running...' : ''));
+				if (wantAutoUnlock) setTimeout(tryUnlockAll, 1500);
+			} else if (tries > 120) {
+				clearInterval(timer);
+				setStatus('game object not detected yet. You can still try after menu loads.');
+			}
+		}, 1000);
+	})();
+	</script>
+
 	<script src="master-loader.js"></script>
 </body>
 </html>
